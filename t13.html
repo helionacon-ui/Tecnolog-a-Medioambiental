@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T13 Gestión ambiental, ACV y huella de carbono · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,69 +101,78 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" class="on" aria-current="page" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a aria-current="page" class="cur" href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T13 Gestión ambiental, ACV y huella de carbono</b><span class="np">13 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c2);--tcs:var(--c2s)">
-<div class="sh"><span class="badge" aria-hidden="true">T13</span><div class="shx"><p class="kick">Tema 13 · Gestión ambiental</p><h2 id="t13">Sistemas de gestión, ciclo de vida y huella de carbono</h2><div class="tags"><span class="tag">29 págs</span><span class="tag">ISO 14001 · EMAS · ACV</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 226" role="img" aria-label="Ciclo PDCA de la gestión ambiental y etapas del ciclo de vida de un producto" xmlns="http://www.w3.org/2000/svg"><rect x="130" y="24" width="96" height="66" rx="14" class="il-box"/><text x="178" y="54" class="il-txt il-b" text-anchor="middle">Plan</text><text x="178" y="74" class="il-txt-s" text-anchor="middle">planificar</text><rect x="230" y="24" width="96" height="66" rx="14" class="il-box"/><text x="278" y="54" class="il-txt il-b" text-anchor="middle">Do</text><text x="278" y="74" class="il-txt-s" text-anchor="middle">hacer</text><rect x="230" y="102" width="96" height="66" rx="14" class="il-box"/><text x="278" y="132" class="il-txt il-b" text-anchor="middle">Check</text><text x="278" y="152" class="il-txt-s" text-anchor="middle">verificar</text><rect x="130" y="102" width="96" height="66" rx="14" class="il-box"/><text x="178" y="132" class="il-txt il-b" text-anchor="middle">Act</text><text x="178" y="152" class="il-txt-s" text-anchor="middle">actuar</text><line x1="228" y1="57" x2="236.6" y2="57.0" class="il-arrow"/><polygon points="242,57 233.9,60.9 233.9,53.1" class="il-ah"/><line x1="278" y1="92" x2="278.0" y2="94.6" class="il-arrow"/><polygon points="278,100 274.1,91.9 281.9,91.9" class="il-ah"/><line x1="228" y1="135" x2="231.4" y2="135.0" class="il-arrow"/><polygon points="226,135 234.1,131.1 234.1,138.9" class="il-ah"/><line x1="178" y1="100" x2="178.0" y2="97.4" class="il-arrow"/><polygon points="178,92 181.9,100.1 174.1,100.1" class="il-ah"/><text x="180" y="200" class="il-txt-s" text-anchor="middle">Mejora continua (ISO 14001)</text><rect x="498.0" y="17.0" width="84" height="30" rx="15" class="il-chip"/><text x="540.0" y="37.0" class="il-txt-s" text-anchor="middle">Materias</text><rect x="602.6162167924668" y="66.75077640500379" width="84" height="30" rx="15" class="il-chip"/><text x="644.6162167924668" y="86.75077640500379" class="il-txt-s" text-anchor="middle">Fabricación</text><rect x="562.656377752172" y="147.2492235949962" width="84" height="30" rx="15" class="il-chip"/><text x="604.656377752172" y="167.2492235949962" class="il-txt-s" text-anchor="middle">Transporte</text><rect x="433.34362224782797" y="147.2492235949962" width="84" height="30" rx="15" class="il-chip"/><text x="475.34362224782797" y="167.2492235949962" class="il-txt-s" text-anchor="middle">Uso</text><rect x="393.3837832075331" y="66.75077640500379" width="84" height="30" rx="15" class="il-chip"/><text x="435.3837832075331" y="86.75077640500379" class="il-txt-s" text-anchor="middle">Residuo</text><circle cx="540" cy="104" r="46" class="il-venn"/><text x="540" y="100" class="il-txt il-b" text-anchor="middle">Ciclo</text><text x="540" y="118" class="il-txt-s" text-anchor="middle">de vida</text></svg><figcaption>La ISO 14001 funciona con un ciclo de mejora continua (planificar, hacer, verificar, actuar). El ACV recorre todas las etapas del producto, de la cuna a la tumba.</figcaption></figure>
+<div class="sh"><span aria-hidden="true" class="badge">T13</span><div class="shx"><p class="kick">Tema 13 · Gestión ambiental</p><h2 id="t13">Sistemas de gestión, ciclo de vida y huella de carbono</h2><div class="tags"><span class="tag">29 págs</span><span class="tag">ISO 14001 · EMAS · ACV</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>ISO 14001:2015 frente a EMAS III:</b> EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010.</li><li><b>Fases de la ISO 14001: estructura PDCA:</b> La ISO 14001:2015 sustituyó a la de 2004 (entró en vigor el 15 de septiembre de 2015); los certificados de 2004 dejaron de ser válidos en septiembre…</li><li><b>Análisis del ciclo de vida (ACV):</b> Caracterización: ejemplo de acidificación El resultado se da en kg de SO₂ equivalentes .</li><li><b>Gestión ambiental:</b> Un sistema de gestión ambiental (como ISO 14001) organiza la mejora continua del impacto de una empresa, con política, objetivos, control y revisión.</li></ul><div class="go"><a href="reels.html#r-t13-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Ciclo PDCA de la gestión ambiental y etapas del ciclo de vida de un producto" role="img" viewbox="0 0 720 226" xmlns="http://www.w3.org/2000/svg"><rect class="il-box" height="66" rx="14" width="96" x="130" y="24"></rect><text class="il-txt il-b" text-anchor="middle" x="178" y="54">Plan</text><text class="il-txt-s" text-anchor="middle" x="178" y="74">planificar</text><rect class="il-box" height="66" rx="14" width="96" x="230" y="24"></rect><text class="il-txt il-b" text-anchor="middle" x="278" y="54">Do</text><text class="il-txt-s" text-anchor="middle" x="278" y="74">hacer</text><rect class="il-box" height="66" rx="14" width="96" x="230" y="102"></rect><text class="il-txt il-b" text-anchor="middle" x="278" y="132">Check</text><text class="il-txt-s" text-anchor="middle" x="278" y="152">verificar</text><rect class="il-box" height="66" rx="14" width="96" x="130" y="102"></rect><text class="il-txt il-b" text-anchor="middle" x="178" y="132">Act</text><text class="il-txt-s" text-anchor="middle" x="178" y="152">actuar</text><line class="il-arrow" x1="228" x2="236.6" y1="57" y2="57.0"></line><polygon class="il-ah" points="242,57 233.9,60.9 233.9,53.1"></polygon><line class="il-arrow" x1="278" x2="278.0" y1="92" y2="94.6"></line><polygon class="il-ah" points="278,100 274.1,91.9 281.9,91.9"></polygon><line class="il-arrow" x1="228" x2="231.4" y1="135" y2="135.0"></line><polygon class="il-ah" points="226,135 234.1,131.1 234.1,138.9"></polygon><line class="il-arrow" x1="178" x2="178.0" y1="100" y2="97.4"></line><polygon class="il-ah" points="178,92 181.9,100.1 174.1,100.1"></polygon><text class="il-txt-s" text-anchor="middle" x="180" y="200">Mejora continua (ISO 14001)</text><rect class="il-chip" height="30" rx="15" width="84" x="498.0" y="17.0"></rect><text class="il-txt-s" text-anchor="middle" x="540.0" y="37.0">Materias</text><rect class="il-chip" height="30" rx="15" width="84" x="602.6162167924668" y="66.75077640500379"></rect><text class="il-txt-s" text-anchor="middle" x="644.6162167924668" y="86.75077640500379">Fabricación</text><rect class="il-chip" height="30" rx="15" width="84" x="562.656377752172" y="147.2492235949962"></rect><text class="il-txt-s" text-anchor="middle" x="604.656377752172" y="167.2492235949962">Transporte</text><rect class="il-chip" height="30" rx="15" width="84" x="433.34362224782797" y="147.2492235949962"></rect><text class="il-txt-s" text-anchor="middle" x="475.34362224782797" y="167.2492235949962">Uso</text><rect class="il-chip" height="30" rx="15" width="84" x="393.3837832075331" y="66.75077640500379"></rect><text class="il-txt-s" text-anchor="middle" x="435.3837832075331" y="86.75077640500379">Residuo</text><circle class="il-venn" cx="540" cy="104" r="46"></circle><text class="il-txt il-b" text-anchor="middle" x="540" y="100">Ciclo</text><text class="il-txt-s" text-anchor="middle" x="540" y="118">de vida</text></svg><figcaption>La ISO 14001 funciona con un ciclo de mejora continua (planificar, hacer, verificar, actuar). El ACV recorre todas las etapas del producto, de la cuna a la tumba.</figcaption></figure>
 <div class="box" style="--tc:var(--c2);border:1px solid var(--line);border-left:4px solid var(--tc);border-radius:12px;padding:14px 18px"><p style="margin:0"><b>Nota:</b> este tema viene de una versión anterior del temario (curso 2024-25). Comprueba con tus apuntes de este curso que entra en el examen antes de dedicarle mucho tiempo.</p></div>
-<div class="zero"><p class="ft">Lo esencial en 30 segundos</p>
-<p class="lede">La <b>ISO 14001:2015</b> y el <b>Reglamento EMAS III</b> son sistemas de gestión medioambiental (SGMA) <b>voluntarios</b> y certificables. El <b>análisis del ciclo de vida (ACV)</b> evalúa el impacto de un producto «<b>de la cuna a la tumba</b>» y la <b>huella de carbono</b> mide los gases de efecto invernadero que genera una organización, producto o servicio.</p></div>
+<details class="fold"><summary>Lo esencial en 30 segundos <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Lo esencial en 30 segundos</p>
+<p class="lede">La <b>ISO 14001:2015</b> y el <b>Reglamento EMAS III</b> son sistemas de gestión medioambiental (SGMA) <b>voluntarios</b> y certificables. El <b>análisis del ciclo de vida (ACV)</b> evalúa el impacto de un producto «<b>de la cuna a la tumba</b>» y la <b>huella de carbono</b> mide los gases de efecto invernadero que genera una organización, producto o servicio.</p></div></div></details>
 <h3>ISO 14001:2015 frente a EMAS III</h3>
 <div class="tw"><table>
 <tr><th>Aspecto</th><th>ISO 14001:2015</th><th>EMAS III</th></tr>
@@ -232,21 +238,22 @@ El resultado se da en <b>kg de SO₂ equivalentes</b>. Factores: <b>SO₂ 1,00</
 <li>Caracterización (ponderación científica) ≠ valoración (criterios socioeconómicos y éticos).</li>
 <li>Contratación: 20 % suministros, <b>10 % obras</b>, 20 % servicios.</li></ul></div>
 <!--manim:tm-t13--><figure class="fig manim-fig" id="anim-tm-t13"><p class="ft">Animación · Huella de carbono</p><div class="manim" data-anim="tm-t13"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t13-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t13-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Gestión ambiental</h4>
 <div class="box key deepnote"><b>Idea clave.</b> un sistema de gestión ambiental (como ISO 14001) organiza la mejora continua del impacto de una empresa, con política, objetivos, control y revisión.</div>
 <ul><li><b>Análisis de ciclo de vida (ACV)</b>: evalúa el impacto de un producto desde la extracción hasta el fin de vida.</li><li><b>Huella de carbono</b>: emisiones de gases de efecto invernadero asociadas a una actividad, en CO2 equivalente.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Huella de carbono</summary><div class="inner"><p><code>Huella = Σ (actividad × factor de emisión)  [kg CO2 eq]</code></p>
 <div class="box trap deepnote"><b>Cuidado.</b> Un factor de emisión mal elegido cambia el resultado mucho. Usa factores oficiales y declara la fuente.</div></div></details>
-</div><!--/deep--></section>
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t12.html" style="--tc:var(--c6)"><small>← Anterior</small><strong>T12 Evaluación de impacto ambiental</strong></a><a class="nx" href="parcial-2024.html" style="--tc:var(--c8)"><small>Siguiente →</small><strong>Primer parcial 2024 resuelto</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t12.html" style="--tc:var(--c6)"><small>← Anterior</small><strong>T12 Evaluación de impacto ambiental</strong></a><a class="nx" href="parcial-2024.html" style="--tc:var(--c8)"><small>Siguiente →</small><strong>Primer parcial 2024 resuelto</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

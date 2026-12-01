@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T4 Depuración y reutilización · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,68 +101,77 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" class="on" aria-current="page" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a aria-current="page" class="cur" href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T4 Depuración y reutilización</b><span class="np">5 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c4);--tcs:var(--c4s)">
-<div class="sh"><span class="badge" aria-hidden="true">T4</span><div class="shx"><p class="kick">Tema 4 · Agua</p><h2 id="t4">Depuración y reutilización</h2><div class="tags"><span class="tag">30 págs</span><span class="tag">fangos activos</span><span class="tag w">fórmulas</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 236" role="img" aria-label="Esquema de una estación depuradora de aguas residuales con línea de agua, recirculación y línea de fangos" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="46" width="100" height="58" rx="12" class="il-box"/><text x="62.0" y="71.5" class="il-txt" text-anchor="middle">Pretrata-</text><text x="62.0" y="87.5" class="il-txt" text-anchor="middle">miento</text><line x1="114" y1="75" x2="130.6" y2="75.0" class="il-arrow"/><polygon points="136,75 127.9,78.9 127.9,71.1" class="il-ah"/><rect x="138" y="46" width="100" height="58" rx="12" class="il-box"/><text x="188.0" y="71.5" class="il-txt" text-anchor="middle">Decantador</text><text x="188.0" y="87.5" class="il-txt" text-anchor="middle">primario</text><line x1="240" y1="75" x2="256.6" y2="75.0" class="il-arrow"/><polygon points="262,75 253.9,78.9 253.9,71.1" class="il-ah"/><rect x="264" y="46" width="100" height="58" rx="12" class="il-box"/><text x="314.0" y="71.5" class="il-txt" text-anchor="middle">Reactor</text><text x="314.0" y="87.5" class="il-txt" text-anchor="middle">biológico</text><line x1="366" y1="75" x2="382.6" y2="75.0" class="il-arrow"/><polygon points="388,75 379.9,78.9 379.9,71.1" class="il-ah"/><rect x="390" y="46" width="100" height="58" rx="12" class="il-box"/><text x="440.0" y="71.5" class="il-txt" text-anchor="middle">Decantador</text><text x="440.0" y="87.5" class="il-txt" text-anchor="middle">secundario</text><line x1="492" y1="75" x2="508.6" y2="75.0" class="il-arrow"/><polygon points="514,75 505.9,78.9 505.9,71.1" class="il-ah"/><rect x="516" y="46" width="100" height="58" rx="12" class="il-box"/><text x="566.0" y="79.5" class="il-txt" text-anchor="middle">Desinfección</text><text x="62.0" y="130" class="il-txt-s" text-anchor="middle">agua residual</text><text x="566.0" y="130" class="il-txt-s" text-anchor="middle">vertido / reutilización</text><path d="M440.0 104 V150 H314.0 V108" class="il-line il-thin"/><line x1="314.0" y1="140" x2="314.0" y2="111.4" class="il-arrow"/><polygon points="314.0,106 317.9,114.1 310.1,114.1" class="il-ah"/><text x="377.0" y="168" class="il-txt-s" text-anchor="middle">recirculación de fangos</text><rect x="12" y="176" width="150" height="44" rx="12" class="il-box"/><text x="87.0" y="202.5" class="il-txt-s" text-anchor="middle">Espesamiento</text><rect x="190" y="176" width="150" height="44" rx="12" class="il-box"/><text x="265.0" y="194.5" class="il-txt-s" text-anchor="middle">Digestión</text><text x="265.0" y="210.5" class="il-txt-s" text-anchor="middle">anaerobia</text><rect x="368" y="176" width="150" height="44" rx="12" class="il-box"/><text x="443.0" y="202.5" class="il-txt-s" text-anchor="middle">Deshidratación</text><line x1="164" y1="198" x2="182.6" y2="198.0" class="il-arrow"/><polygon points="188,198 179.9,201.9 179.9,194.1" class="il-ah"/><line x1="342" y1="198" x2="360.6" y2="198.0" class="il-arrow"/><polygon points="366,198 357.9,201.9 357.9,194.1" class="il-ah"/><text x="560" y="198" class="il-txt-s" text-anchor="start">línea de fangos</text></svg><figcaption>La línea de agua elimina sólidos y materia orgánica; los fangos que se generan siguen su propia línea de espesamiento, digestión y deshidratación.</figcaption></figure>
-<div class="zero"><p class="ft">La EDAR en una línea</p>
-<p class="run"><b>Pretratamiento:</b> (desbaste → desarenado → grasas) → <b>decantación primaria</b> (~2 h) → <b>reactor biológico</b> (fangos activos) → <b>decantador secundario</b> → desinfección. Los fangos se espesan, se <b>digieren</b> y se <b>deshidratan</b>.</p></div>
+<div class="sh"><span aria-hidden="true" class="badge">T4</span><div class="shx"><p class="kick">Tema 4 · Agua</p><h2 id="t4">Depuración y reutilización</h2><div class="tags"><span class="tag">30 págs</span><span class="tag">fangos activos</span><span class="tag w">fórmulas</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>La EDAR en una línea:</b> Pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor biológico (fangos activos) → decantador secundario →…</li><li><b>Fangos activos: parámetros de diseño:</b> Decantador secundario V<sub>ASC</sub>=Q/S (m³/m²·h) · C<sub>S</sub>=QX/S (kg SS/m²·h).</li><li><b>Aguas de la industria electrónica:</b> Electrocoagulación Celda con ánodo (Fe, Al o Ti) y cátodo.</li><li><b>Reutilización del agua (RD 1085/2024):</b> Sustituye al RD 1620/2007 y adapta el Reglamento (UE) 2020/741 .</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Esquema de una estación depuradora de aguas residuales con línea de agua, recirculación y línea de fangos" role="img" viewbox="0 0 720 236" xmlns="http://www.w3.org/2000/svg"><rect class="il-box" height="58" rx="12" width="100" x="12" y="46"></rect><text class="il-txt" text-anchor="middle" x="62.0" y="71.5">Pretrata-</text><text class="il-txt" text-anchor="middle" x="62.0" y="87.5">miento</text><line class="il-arrow" x1="114" x2="130.6" y1="75" y2="75.0"></line><polygon class="il-ah" points="136,75 127.9,78.9 127.9,71.1"></polygon><rect class="il-box" height="58" rx="12" width="100" x="138" y="46"></rect><text class="il-txt" text-anchor="middle" x="188.0" y="71.5">Decantador</text><text class="il-txt" text-anchor="middle" x="188.0" y="87.5">primario</text><line class="il-arrow" x1="240" x2="256.6" y1="75" y2="75.0"></line><polygon class="il-ah" points="262,75 253.9,78.9 253.9,71.1"></polygon><rect class="il-box" height="58" rx="12" width="100" x="264" y="46"></rect><text class="il-txt" text-anchor="middle" x="314.0" y="71.5">Reactor</text><text class="il-txt" text-anchor="middle" x="314.0" y="87.5">biológico</text><line class="il-arrow" x1="366" x2="382.6" y1="75" y2="75.0"></line><polygon class="il-ah" points="388,75 379.9,78.9 379.9,71.1"></polygon><rect class="il-box" height="58" rx="12" width="100" x="390" y="46"></rect><text class="il-txt" text-anchor="middle" x="440.0" y="71.5">Decantador</text><text class="il-txt" text-anchor="middle" x="440.0" y="87.5">secundario</text><line class="il-arrow" x1="492" x2="508.6" y1="75" y2="75.0"></line><polygon class="il-ah" points="514,75 505.9,78.9 505.9,71.1"></polygon><rect class="il-box" height="58" rx="12" width="100" x="516" y="46"></rect><text class="il-txt" text-anchor="middle" x="566.0" y="79.5">Desinfección</text><text class="il-txt-s" text-anchor="middle" x="62.0" y="130">agua residual</text><text class="il-txt-s" text-anchor="middle" x="566.0" y="130">vertido / reutilización</text><path class="il-line il-thin" d="M440.0 104 V150 H314.0 V108"></path><line class="il-arrow" x1="314.0" x2="314.0" y1="140" y2="111.4"></line><polygon class="il-ah" points="314.0,106 317.9,114.1 310.1,114.1"></polygon><text class="il-txt-s" text-anchor="middle" x="377.0" y="168">recirculación de fangos</text><rect class="il-box" height="44" rx="12" width="150" x="12" y="176"></rect><text class="il-txt-s" text-anchor="middle" x="87.0" y="202.5">Espesamiento</text><rect class="il-box" height="44" rx="12" width="150" x="190" y="176"></rect><text class="il-txt-s" text-anchor="middle" x="265.0" y="194.5">Digestión</text><text class="il-txt-s" text-anchor="middle" x="265.0" y="210.5">anaerobia</text><rect class="il-box" height="44" rx="12" width="150" x="368" y="176"></rect><text class="il-txt-s" text-anchor="middle" x="443.0" y="202.5">Deshidratación</text><line class="il-arrow" x1="164" x2="182.6" y1="198" y2="198.0"></line><polygon class="il-ah" points="188,198 179.9,201.9 179.9,194.1"></polygon><line class="il-arrow" x1="342" x2="360.6" y1="198" y2="198.0"></line><polygon class="il-ah" points="366,198 357.9,201.9 357.9,194.1"></polygon><text class="il-txt-s" text-anchor="start" x="560" y="198">línea de fangos</text></svg><figcaption>La línea de agua elimina sólidos y materia orgánica; los fangos que se generan siguen su propia línea de espesamiento, digestión y deshidratación.</figcaption></figure>
+<details class="fold"><summary>La EDAR en una línea <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">La EDAR en una línea</p>
+<p class="run"><b>Pretratamiento:</b> (desbaste → desarenado → grasas) → <b>decantación primaria</b> (~2 h) → <b>reactor biológico</b> (fangos activos) → <b>decantador secundario</b> → desinfección. Los fangos se espesan, se <b>digieren</b> y se <b>deshidratan</b>.</p></div></div></details>
 <h3>Pretratamiento y decantación primaria</h3>
 <ul>
 <li><b>Desbaste</b>: rejas de barras (≈ 25 mm, separación 50–100 mm) y tamices; velocidad de paso <b>0,6–1,0 m/s</b>.</li>
@@ -238,22 +244,23 @@ $$\tfrac{\text{eq-g}}{t}=QN\eta\qquad I=\frac{F\,Q\,N\,\eta}{n\,E_c}\qquad P=R\,
 <li>La electrodiálisis <b>no</b> es lo mismo que la electrocoagulación: una separa iones con membranas, la otra coagula con cationes del ánodo.</li>
 <li>El decantador secundario se dimensiona a <b>caudal punta</b>, no al medio.</li></ul></div>
 <!--manim:tm-t4--><figure class="fig manim-fig" id="anim-tm-t4"><p class="ft">Animación · Fangos activos y cinética de Monod</p><div class="manim" data-anim="tm-t4"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t4-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t4-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Depuración de aguas residuales</h4>
 <ol class="pasos"><li>Pretratamiento: rejas, desarenado y desengrasado.</li><li>Tratamiento primario: decantación.</li><li>Tratamiento secundario: biológico, por fangos activos.</li><li>Tratamiento terciario: eliminación de nutrientes o de patógenos.</li></ol>
 <details class="dem"><summary><span class="pn">∴</span>Fangos</summary><div class="inner"><p>Los fangos se espesan, se estabilizan (por digestión anaerobia, con producción de biogás) y se deshidratan antes de su destino final.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Los fangos son residuo y su gestión suele costar más que el agua tratada. No los olvides en un balance de costes.</div></div></details>
 <h4><span class="hn">2</span>Reutilización</h4>
 <p>El agua depurada puede reutilizarse para riego, usos industriales o recarga de acuíferos, siempre según el uso y con la calidad exigida.</p>
-</div><!--/deep--></section>
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t3.html" style="--tc:var(--c3)"><small>← Anterior</small><strong>T3 Potabilización y membranas</strong></a><a class="nx" href="t5.html" style="--tc:var(--c5)"><small>Siguiente →</small><strong>T5 Transporte y dispersión</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t3.html" style="--tc:var(--c3)"><small>← Anterior</small><strong>T3 Potabilización y membranas</strong></a><a class="nx" href="t5.html" style="--tc:var(--c5)"><small>Siguiente →</small><strong>T5 Transporte y dispersión</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

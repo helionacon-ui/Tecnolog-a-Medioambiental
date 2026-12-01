@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T5 Transporte y dispersión · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,72 +101,81 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" class="on" aria-current="page" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a aria-current="page" class="cur" href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T5 Transporte y dispersión</b><span class="np">6 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c5);--tcs:var(--c5s)">
-<div class="sh"><span class="badge" aria-hidden="true">T5</span><div class="shx"><p class="kick">Tema 5 · Aire</p><h2 id="t5">Transporte y dispersión de contaminantes</h2><div class="tags"><span class="tag">30 págs</span><span class="tag">modelo gaussiano</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 226" role="img" aria-label="Tres formas de penacho según la estabilidad atmosférica" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="14" width="212" height="176" rx="12" class="il-box"/><text x="116" y="38" class="il-txt" text-anchor="middle">Inestable · looping</text><line x1="22" y1="170" x2="210" y2="170" class="il-ax"/><rect x="40" y="108" width="8" height="62" class="il-acc"/><polyline points="48.0,110.0 54.0,113.6 60.0,117.6 66.0,121.2 72.0,123.7 78.0,124.4 84.0,122.7 90.0,118.6 96.0,112.2 102.0,104.2 108.0,95.6 114.0,87.4 120.0,80.9 126.0,77.1 132.0,76.9 138.0,80.5 144.0,87.7 150.0,97.8 156.0,109.5 162.0,121.3 168.0,131.5 174.0,138.5 180.0,141.0 186.0,138.4 192.0,130.5 198.0,118.1" class="il-line"/><rect x="254" y="14" width="212" height="176" rx="12" class="il-box"/><text x="360" y="38" class="il-txt" text-anchor="middle">Neutra · coning</text><line x1="266" y1="170" x2="454" y2="170" class="il-ax"/><rect x="284" y="108" width="8" height="62" class="il-acc"/><polygon points="292.0,110.0 299.5,110.1 307.0,110.2 314.5,110.3 322.0,110.4 329.5,110.5 337.0,110.6 344.5,110.7 352.0,110.8 359.5,110.9 367.0,111.0 374.5,111.1 382.0,111.2 389.5,111.3 397.0,111.4 404.5,111.5 412.0,111.6 419.5,111.7 427.0,111.8 434.5,111.9 442.0,112.0 442.0,168.0 434.5,165.1 427.0,162.2 419.5,159.3 412.0,156.4 404.5,153.5 397.0,150.6 389.5,147.7 382.0,144.8 374.5,141.9 367.0,139.0 359.5,136.1 352.0,133.2 344.5,130.3 337.0,127.4 329.5,124.5 322.0,121.6 314.5,118.7 307.0,115.8 299.5,112.9 292.0,110.0" class="il-plume"/><polyline points="292.0,110.0 299.5,111.5 307.0,113.0 314.5,114.5 322.0,116.0 329.5,117.5 337.0,119.0 344.5,120.5 352.0,122.0 359.5,123.5 367.0,125.0 374.5,126.5 382.0,128.0 389.5,129.5 397.0,131.0 404.5,132.5 412.0,134.0 419.5,135.5 427.0,137.0 434.5,138.5 442.0,140.0" class="il-line il-thin"/><rect x="498" y="14" width="212" height="176" rx="12" class="il-box"/><text x="604" y="38" class="il-txt" text-anchor="middle">Estable · fanning</text><line x1="510" y1="170" x2="698" y2="170" class="il-ax"/><rect x="528" y="108" width="8" height="62" class="il-acc"/><polygon points="536.0,110.0 543.5,109.8 551.0,109.6 558.5,109.4 566.0,109.2 573.5,109.0 581.0,108.8 588.5,108.6 596.0,108.4 603.5,108.2 611.0,108.0 618.5,107.8 626.0,107.6 633.5,107.4 641.0,107.2 648.5,107.0 656.0,106.8 663.5,106.6 671.0,106.4 678.5,106.2 686.0,106.0 686.0,116.0 678.5,115.8 671.0,115.6 663.5,115.4 656.0,115.2 648.5,115.0 641.0,114.8 633.5,114.6 626.0,114.4 618.5,114.2 611.0,114.0 603.5,113.8 596.0,113.6 588.5,113.4 581.0,113.2 573.5,113.0 566.0,112.8 558.5,112.6 551.0,112.4 543.5,112.2 536.0,112.0" class="il-plume"/><text x="116" y="210" class="il-txt-s" text-anchor="middle">se mezcla con fuerza</text><text x="360" y="210" class="il-txt-s" text-anchor="middle">cono simétrico</text><text x="604" y="210" class="il-txt-s" text-anchor="middle">capa fina, no sube ni baja</text></svg><figcaption>La forma del penacho delata la estabilidad del aire: inestable (looping), neutra (coning) y estable (fanning). Es la base del modelo gaussiano.</figcaption></figure>
-<div class="zero"><p class="ft">Lo esencial</p>
+<div class="sh"><span aria-hidden="true" class="badge">T5</span><div class="shx"><p class="kick">Tema 5 · Aire</p><h2 id="t5">Transporte y dispersión de contaminantes</h2><div class="tags"><span class="tag">30 págs</span><span class="tag">modelo gaussiano</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Estabilidad atmosférica:</b> Inversión por radiación Noches despejadas de invierno: el suelo se enfría.</li><li><b>Los 6 penachos:</b> La dispersión depende del viento medio (transporte) y de la turbulencia (mecánica y convectiva).</li><li><b>Modelo gaussiano de dispersión:</b> Eje del penacho (y=0): se elimina el primer exponencial.</li><li><b>Concentración a nivel del suelo, paso a paso:</b> Para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la fórmula gaussiana con σ_y y σ_z de la clase de…</li><li><b>Índice Nacional de Calidad del Aire (ICA):</b> Orden TEC/351/2019, basado en el RD 102/2011.</li></ul><div class="go"><a href="reels.html#r-t5-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Tres formas de penacho según la estabilidad atmosférica" role="img" viewbox="0 0 720 226" xmlns="http://www.w3.org/2000/svg"><rect class="il-box" height="176" rx="12" width="212" x="10" y="14"></rect><text class="il-txt" text-anchor="middle" x="116" y="38">Inestable · looping</text><line class="il-ax" x1="22" x2="210" y1="170" y2="170"></line><rect class="il-acc" height="62" width="8" x="40" y="108"></rect><polyline class="il-line" points="48.0,110.0 54.0,113.6 60.0,117.6 66.0,121.2 72.0,123.7 78.0,124.4 84.0,122.7 90.0,118.6 96.0,112.2 102.0,104.2 108.0,95.6 114.0,87.4 120.0,80.9 126.0,77.1 132.0,76.9 138.0,80.5 144.0,87.7 150.0,97.8 156.0,109.5 162.0,121.3 168.0,131.5 174.0,138.5 180.0,141.0 186.0,138.4 192.0,130.5 198.0,118.1"></polyline><rect class="il-box" height="176" rx="12" width="212" x="254" y="14"></rect><text class="il-txt" text-anchor="middle" x="360" y="38">Neutra · coning</text><line class="il-ax" x1="266" x2="454" y1="170" y2="170"></line><rect class="il-acc" height="62" width="8" x="284" y="108"></rect><polygon class="il-plume" points="292.0,110.0 299.5,110.1 307.0,110.2 314.5,110.3 322.0,110.4 329.5,110.5 337.0,110.6 344.5,110.7 352.0,110.8 359.5,110.9 367.0,111.0 374.5,111.1 382.0,111.2 389.5,111.3 397.0,111.4 404.5,111.5 412.0,111.6 419.5,111.7 427.0,111.8 434.5,111.9 442.0,112.0 442.0,168.0 434.5,165.1 427.0,162.2 419.5,159.3 412.0,156.4 404.5,153.5 397.0,150.6 389.5,147.7 382.0,144.8 374.5,141.9 367.0,139.0 359.5,136.1 352.0,133.2 344.5,130.3 337.0,127.4 329.5,124.5 322.0,121.6 314.5,118.7 307.0,115.8 299.5,112.9 292.0,110.0"></polygon><polyline class="il-line il-thin" points="292.0,110.0 299.5,111.5 307.0,113.0 314.5,114.5 322.0,116.0 329.5,117.5 337.0,119.0 344.5,120.5 352.0,122.0 359.5,123.5 367.0,125.0 374.5,126.5 382.0,128.0 389.5,129.5 397.0,131.0 404.5,132.5 412.0,134.0 419.5,135.5 427.0,137.0 434.5,138.5 442.0,140.0"></polyline><rect class="il-box" height="176" rx="12" width="212" x="498" y="14"></rect><text class="il-txt" text-anchor="middle" x="604" y="38">Estable · fanning</text><line class="il-ax" x1="510" x2="698" y1="170" y2="170"></line><rect class="il-acc" height="62" width="8" x="528" y="108"></rect><polygon class="il-plume" points="536.0,110.0 543.5,109.8 551.0,109.6 558.5,109.4 566.0,109.2 573.5,109.0 581.0,108.8 588.5,108.6 596.0,108.4 603.5,108.2 611.0,108.0 618.5,107.8 626.0,107.6 633.5,107.4 641.0,107.2 648.5,107.0 656.0,106.8 663.5,106.6 671.0,106.4 678.5,106.2 686.0,106.0 686.0,116.0 678.5,115.8 671.0,115.6 663.5,115.4 656.0,115.2 648.5,115.0 641.0,114.8 633.5,114.6 626.0,114.4 618.5,114.2 611.0,114.0 603.5,113.8 596.0,113.6 588.5,113.4 581.0,113.2 573.5,113.0 566.0,112.8 558.5,112.6 551.0,112.4 543.5,112.2 536.0,112.0"></polygon><text class="il-txt-s" text-anchor="middle" x="116" y="210">se mezcla con fuerza</text><text class="il-txt-s" text-anchor="middle" x="360" y="210">cono simétrico</text><text class="il-txt-s" text-anchor="middle" x="604" y="210">capa fina, no sube ni baja</text></svg><figcaption>La forma del penacho delata la estabilidad del aire: inestable (looping), neutra (coning) y estable (fanning). Es la base del modelo gaussiano.</figcaption></figure>
+<details class="fold"><summary>Lo esencial <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Lo esencial</p>
 <ul>
 <li><b>Contaminante primario</b>: sale directo de la fuente (aerosoles, SOₓ, NOₓ, CO, CO₂, HC, metales pesados). <b>Secundario</b>: se forma en la atmósfera por reacción del primario, normalmente fotoquímica (O₃, aldehídos, cetonas, ácidos, H₂O₂, PAN).</li>
 <li>El <b>80 %</b> de los contaminantes antropogénicos procede de combustibles fósiles. Ley 34/2007 de calidad del aire.</li>
 <li><b>Emisión</b>: descarga a la atmósfera desde una fuente. <b>Inmisión</b> (nivel de contaminación): cantidad de contaminante en el aire ambiente o depositada, en un periodo; se asocia al objetivo de calidad del aire. <b>MTD</b> (mejores técnicas disponibles): fase más eficaz y avanzada de desarrollo, base de los valores límite de emisión.</li>
-</ul></div>
+</ul></div></div></details>
 <h3>La atmósfera por capas</h3>
 <div class="tw"><table>
 <tr><th>Capa</th><th>Qué pasa con la temperatura</th><th>Datos</th></tr>
@@ -246,12 +252,12 @@ $$\sigma_y=a\,x^{0,894}\qquad\sigma_z=c\,x^{d}+f$$
 <h3 id="t5-gauss-paso">Concentración a nivel del suelo, paso a paso</h3>
 <p>Para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la fórmula gaussiana con σ_y y σ_z de la clase de estabilidad. La figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método.</p>
 <figure class="fig"><p class="ft">Figura interactiva · Q = 100 g/s, U = 5 m/s, h_s = 50 m, Δh = 30 m, clase D, x = 2 km</p>
-<div id="gau-paso" style="font-family:system-ui,sans-serif"><input id="gau-paso-s" type="range" min="0" max="6" step="1" value="0" style="width:100%"><div id="gau-paso-l" style="font-size:13px;color:#56635e;margin:4px 0">paso de la resolución (0 = enunciado): 0</div><canvas id="gau-paso-c" width="640" height="260" style="width:100%;max-width:640px;height:auto;display:block"></canvas><div id="gau-paso-t" style="font-size:15px;line-height:1.5;margin-top:8px;min-height:110px"></div></div>
+<div id="gau-paso" style="font-family:system-ui,sans-serif"><input id="gau-paso-s" max="6" min="0" step="1" style="width:100%" type="range" value="0"/><div id="gau-paso-l" style="font-size:13px;color:#56635e;margin:4px 0">paso de la resolución (0 = enunciado): 0</div><canvas height="260" id="gau-paso-c" style="width:100%;max-width:640px;height:auto;display:block" width="640"></canvas><div id="gau-paso-t" style="font-size:15px;line-height:1.5;margin-top:8px;min-height:110px"></div></div>
 <figcaption>Curva: concentración en el eje y a nivel del suelo en función de la distancia x a la chimenea, con la misma clase D. El punto marca x = 2 km. El eje horizontal muestra la distancia y el vertical la concentración en µg/m³.</figcaption></figure>
 <div class="box trap"><h4>Trampas</h4><ul>
 <li>Usar h_s en lugar de h_e = h_s + Δh: la sobreelevación del penacho cuenta en la exponencial.</li>
 <li>Pasar Q en g/s y σ en m sin convertir: el resultado sale en g/m³, y hay que multiplicar por 10⁶ para µg/m³.</li>
-<li>Usar los coeficientes de σ_z para x > 1 km con x ≤ 1 km, o al revés. La distancia decide la fila de la tabla.</li>
+<li>Usar los coeficientes de σ_z para x &gt; 1 km con x ≤ 1 km, o al revés. La distancia decide la fila de la tabla.</li>
 </ul></div>
 <script>
 (function(){
@@ -316,23 +322,23 @@ $$\sigma_y=a\,x^{0,894}\qquad\sigma_z=c\,x^{d}+f$$
 <li>Las inversiones por radiación son <b>locales y bajas</b>; las de subsidencia son <b>altas y duraderas</b>.</li>
 <li>En el gaussiano, $\sigma$ se calcula con $x$ en <b>km</b>, no en m.</li></ul></div>
 <!--manim:tm-t5--><figure class="fig manim-fig" id="anim-tm-t5"><p class="ft">Animación · Penacho gaussiano</p><div class="manim" data-anim="tm-t5"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t5-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t5-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Dispersión de contaminantes</h4>
 <div class="box key deepnote"><b>Idea clave.</b> un contaminante emitido por una chimenea se dispersa por el viento y la turbulencia. La concentración disminuye con la distancia y depende de la altura de emisión y de la estabilidad atmosférica.</div>
 <ul><li><b>Viento</b>: transporta el contaminante.</li><li><b>Turbulencia</b>: lo diluye en el aire.</li><li><b>Estabilidad</b>: con inversión térmica, el contaminante queda atrapado cerca del suelo.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Modelo gaussiano de pluma</summary><div class="inner"><p><code>C(x,y,z) = Q / (2 π u σy σz) · exp(−y²/2σy²) · [exp(−(z−H)²/2σz²) + exp(−(z+H)²/2σz²)]</code></p>
 <p>Q es la tasa de emisión, u la velocidad del viento, H la altura efectiva de la chimenea y \sigma_y, \sigma_z los coeficientes de dispersión, que crecen con la distancia.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Una chimenea más alta reduce la concentración a nivel del suelo, pero no reduce la emisión. Es una solución local, no global.</div></div></details>
-</div><!--/deep--></section>
-
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t4.html" style="--tc:var(--c4)"><small>← Anterior</small><strong>T4 Depuración y reutilización</strong></a><a class="nx" href="t6.html" style="--tc:var(--c6)"><small>Siguiente →</small><strong>T6 Medida</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t4.html" style="--tc:var(--c4)"><small>← Anterior</small><strong>T4 Depuración y reutilización</strong></a><a class="nx" href="t6.html" style="--tc:var(--c6)"><small>Siguiente →</small><strong>T6 Medida</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

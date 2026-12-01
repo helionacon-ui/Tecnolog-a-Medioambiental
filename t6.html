@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T6 Medida · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,68 +101,77 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" class="on" aria-current="page" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a aria-current="page" class="cur" href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T6 Medida</b><span class="np">7 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c6);--tcs:var(--c6s)">
-<div class="sh"><span class="badge" aria-hidden="true">T6</span><div class="shx"><p class="kick">Tema 6 · Aire</p><h2 id="t6">Medida de contaminantes</h2><div class="tags"><span class="tag">39 págs</span><span class="tag">qué técnica mide qué</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 232" role="img" aria-label="Cadena de medida de contaminantes y escala de ruido en dB(A)" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="40" width="104" height="56" rx="12" class="il-box"/><text x="66.0" y="64.5" class="il-txt" text-anchor="middle">Sonda</text><text x="66.0" y="80.5" class="il-txt" text-anchor="middle">de toma</text><line x1="120" y1="68" x2="144.6" y2="68.0" class="il-arrow"/><polygon points="150,68 141.9,71.9 141.9,64.1" class="il-ah"/><rect x="140" y="40" width="104" height="56" rx="12" class="il-box"/><text x="192.0" y="64.5" class="il-txt" text-anchor="middle">Línea y</text><text x="192.0" y="80.5" class="il-txt" text-anchor="middle">acondic.</text><line x1="246" y1="68" x2="270.6" y2="68.0" class="il-arrow"/><polygon points="276,68 267.9,71.9 267.9,64.1" class="il-ah"/><rect x="266" y="40" width="104" height="56" rx="12" class="il-box"/><text x="318.0" y="72.5" class="il-txt" text-anchor="middle">Analizador</text><line x1="372" y1="68" x2="396.6" y2="68.0" class="il-arrow"/><polygon points="402,68 393.9,71.9 393.9,64.1" class="il-ah"/><rect x="392" y="40" width="104" height="56" rx="12" class="il-box"/><text x="444.0" y="64.5" class="il-txt" text-anchor="middle">Registro</text><text x="444.0" y="80.5" class="il-txt" text-anchor="middle">y ICA</text><text x="66.0" y="126" class="il-txt-s" text-anchor="middle">muestra</text><defs><linearGradient id="g6" x1="0" x2="1"><stop offset="0" stop-color="var(--c6)"/><stop offset=".55" stop-color="var(--c4)"/><stop offset="1" stop-color="var(--c5)"/></linearGradient></defs><rect x="14" y="176" width="692" height="18" rx="9" fill="url(#g6)"/><line x1="83.2" y1="170" x2="83.2" y2="200" class="il-ax"/><text x="83.2" y="216" class="il-txt-s" text-anchor="middle">30 dB biblioteca</text><line x1="221.6" y1="170" x2="221.6" y2="200" class="il-ax"/><text x="221.6" y="216" class="il-txt-s" text-anchor="middle">50 charla</text><line x1="360.0" y1="170" x2="360.0" y2="200" class="il-ax"/><text x="360.0" y="216" class="il-txt-s" text-anchor="middle">70 calle</text><line x1="498.4" y1="170" x2="498.4" y2="200" class="il-ax"/><text x="498.4" y="216" class="il-txt-s" text-anchor="middle">90 taller</text><line x1="636.8000000000001" y1="170" x2="636.8000000000001" y2="200" class="il-ax"/><text x="636.8000000000001" y="216" class="il-txt-s" text-anchor="middle">110 concierto</text><text x="14" y="160" class="il-txt" text-anchor="start">Nivel de ruido, dB(A)</text><polyline points="560.0,70.0 562.2,73.3 564.4,76.6 566.6,79.6 568.8,81.9 571.0,83.2 573.2,83.1 575.4,81.7 577.6,79.0 579.8,75.0 582.0,70.3 584.2,65.1 586.4,60.1 588.6,55.8 590.8,52.7 593.0,51.2 595.2,51.5 597.4,53.7 599.6,57.6 601.8,63.0 604.0,69.3 606.2,75.9 608.4,82.2 610.6,87.4 612.8,91.0 615.0,92.7 617.2,92.1 619.4,89.3 621.6,84.6 623.8,78.3 626.0,71.2 628.2,63.8 630.4,57.0 632.6,51.4 634.8,47.6 637.0,46.0 639.2,46.8 641.4,49.8 643.6,54.8 645.8,61.2 648.0,68.4 650.2,75.7 652.4,82.3 654.6,87.6 656.8,91.0 659.0,92.4 661.2,91.5 663.4,88.6 665.6,84.0 667.8,78.1 670.0,71.7 672.2,65.4 674.4,59.8 676.6,55.4 678.8,52.6 681.0,51.7 683.2,52.6 685.4,55.1 687.6,58.9 689.8,63.5 692.0,68.4 694.2,73.2 696.4,77.2 698.6,80.3 700.8,82.1 703.0,82.5" class="il-line"/><text x="630" y="120" class="il-txt-s" text-anchor="middle">señal sonora</text></svg><figcaption>Medir bien exige una cadena completa, desde la toma de muestra hasta el registro. El ruido se expresa en dB(A), una escala logarítmica.</figcaption></figure>
-<div class="zero"><p class="ft">Lo esencial</p>
-<p class="lede">Métodos <b>continuos</b> (captación y análisis automático en el punto) frente a <b>discontinuos</b> (captar, llevar al laboratorio y analizar). Ambos sirven para emisión e inmisión. La mayoría de analizadores de referencia para gases son <b>ópticos</b>; aprende la <b>pareja contaminante ↔ técnica</b>.</p></div>
+<div class="sh"><span aria-hidden="true" class="badge">T6</span><div class="shx"><p class="kick">Tema 6 · Aire</p><h2 id="t6">Medida de contaminantes</h2><div class="tags"><span class="tag">39 págs</span><span class="tag">qué técnica mide qué</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Ruido:</b> Rango audible: 20 µPa (0 dB) a 200 Pa (140 dB).</li><li><b>Muestreo y medida:</b> Una medida ambiental es válida si el muestreo es representativo del lugar y del tiempo.</li></ul><div class="go"><a href="reels.html#r-t6-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Cadena de medida de contaminantes y escala de ruido en dB(A)" role="img" viewbox="0 0 720 232" xmlns="http://www.w3.org/2000/svg"><rect class="il-box" height="56" rx="12" width="104" x="14" y="40"></rect><text class="il-txt" text-anchor="middle" x="66.0" y="64.5">Sonda</text><text class="il-txt" text-anchor="middle" x="66.0" y="80.5">de toma</text><line class="il-arrow" x1="120" x2="144.6" y1="68" y2="68.0"></line><polygon class="il-ah" points="150,68 141.9,71.9 141.9,64.1"></polygon><rect class="il-box" height="56" rx="12" width="104" x="140" y="40"></rect><text class="il-txt" text-anchor="middle" x="192.0" y="64.5">Línea y</text><text class="il-txt" text-anchor="middle" x="192.0" y="80.5">acondic.</text><line class="il-arrow" x1="246" x2="270.6" y1="68" y2="68.0"></line><polygon class="il-ah" points="276,68 267.9,71.9 267.9,64.1"></polygon><rect class="il-box" height="56" rx="12" width="104" x="266" y="40"></rect><text class="il-txt" text-anchor="middle" x="318.0" y="72.5">Analizador</text><line class="il-arrow" x1="372" x2="396.6" y1="68" y2="68.0"></line><polygon class="il-ah" points="402,68 393.9,71.9 393.9,64.1"></polygon><rect class="il-box" height="56" rx="12" width="104" x="392" y="40"></rect><text class="il-txt" text-anchor="middle" x="444.0" y="64.5">Registro</text><text class="il-txt" text-anchor="middle" x="444.0" y="80.5">y ICA</text><text class="il-txt-s" text-anchor="middle" x="66.0" y="126">muestra</text><defs><lineargradient id="g6" x1="0" x2="1"><stop offset="0" stop-color="var(--c6)"></stop><stop offset=".55" stop-color="var(--c4)"></stop><stop offset="1" stop-color="var(--c5)"></stop></lineargradient></defs><rect fill="url(#g6)" height="18" rx="9" width="692" x="14" y="176"></rect><line class="il-ax" x1="83.2" x2="83.2" y1="170" y2="200"></line><text class="il-txt-s" text-anchor="middle" x="83.2" y="216">30 dB biblioteca</text><line class="il-ax" x1="221.6" x2="221.6" y1="170" y2="200"></line><text class="il-txt-s" text-anchor="middle" x="221.6" y="216">50 charla</text><line class="il-ax" x1="360.0" x2="360.0" y1="170" y2="200"></line><text class="il-txt-s" text-anchor="middle" x="360.0" y="216">70 calle</text><line class="il-ax" x1="498.4" x2="498.4" y1="170" y2="200"></line><text class="il-txt-s" text-anchor="middle" x="498.4" y="216">90 taller</text><line class="il-ax" x1="636.8000000000001" x2="636.8000000000001" y1="170" y2="200"></line><text class="il-txt-s" text-anchor="middle" x="636.8000000000001" y="216">110 concierto</text><text class="il-txt" text-anchor="start" x="14" y="160">Nivel de ruido, dB(A)</text><polyline class="il-line" points="560.0,70.0 562.2,73.3 564.4,76.6 566.6,79.6 568.8,81.9 571.0,83.2 573.2,83.1 575.4,81.7 577.6,79.0 579.8,75.0 582.0,70.3 584.2,65.1 586.4,60.1 588.6,55.8 590.8,52.7 593.0,51.2 595.2,51.5 597.4,53.7 599.6,57.6 601.8,63.0 604.0,69.3 606.2,75.9 608.4,82.2 610.6,87.4 612.8,91.0 615.0,92.7 617.2,92.1 619.4,89.3 621.6,84.6 623.8,78.3 626.0,71.2 628.2,63.8 630.4,57.0 632.6,51.4 634.8,47.6 637.0,46.0 639.2,46.8 641.4,49.8 643.6,54.8 645.8,61.2 648.0,68.4 650.2,75.7 652.4,82.3 654.6,87.6 656.8,91.0 659.0,92.4 661.2,91.5 663.4,88.6 665.6,84.0 667.8,78.1 670.0,71.7 672.2,65.4 674.4,59.8 676.6,55.4 678.8,52.6 681.0,51.7 683.2,52.6 685.4,55.1 687.6,58.9 689.8,63.5 692.0,68.4 694.2,73.2 696.4,77.2 698.6,80.3 700.8,82.1 703.0,82.5"></polyline><text class="il-txt-s" text-anchor="middle" x="630" y="120">señal sonora</text></svg><figcaption>Medir bien exige una cadena completa, desde la toma de muestra hasta el registro. El ruido se expresa en dB(A), una escala logarítmica.</figcaption></figure>
+<details class="fold"><summary>Lo esencial <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Lo esencial</p>
+<p class="lede">Métodos <b>continuos</b> (captación y análisis automático en el punto) frente a <b>discontinuos</b> (captar, llevar al laboratorio y analizar). Ambos sirven para emisión e inmisión. La mayoría de analizadores de referencia para gases son <b>ópticos</b>; aprende la <b>pareja contaminante ↔ técnica</b>.</p></div></div></details>
 <h3>Muestreo</h3>
 <div class="tw"><table>
 <tr><th>Muestreador</th><th>Cómo funciona</th><th>Datos</th></tr>
@@ -242,22 +248,22 @@ $$L_p=10\log\frac{p^2}{p_0^2}=20\log\frac{p}{p_0}\ \ (p_0=20\ \mu\text{Pa})\qqua
 <li>Duplicar la presión sonora son +6 dB; duplicar la <b>energía</b> (dos fuentes iguales) son +3 dB.</li>
 <li>Los valores límite de NO₂ y SO₂ tienen versión <b>horaria</b> (con nº máximo de superaciones) y otra diaria o anual.</li></ul></div>
 <!--manim:tm-t6--><figure class="fig manim-fig" id="anim-tm-t6"><p class="ft">Animación · Suma de niveles sonoros</p><div class="manim" data-anim="tm-t6"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t6-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t6-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Muestreo y medida</h4>
 <div class="box key deepnote"><b>Idea clave.</b> una medida ambiental es válida si el muestreo es representativo del lugar y del tiempo. Un dato aislado no sirve para decidir.</div>
 <ul><li><b>Muestra puntual</b>: un instante. <b>Muestra compuesta</b>: varias muestras mezcladas en un periodo.</li><li>Hay que registrar las condiciones de muestreo: hora, lugar, caudal y temperatura.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Incertidumbre</summary><div class="inner"><p>Toda medida tiene error. Se expresa con un valor y una incertidumbre. Cuantas más medidas independientes, menor es el error de la media.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Un límite de emisión comparado con una medida sin incertidumbre puede llevar a una decisión incorrecta. Tenla siempre en cuenta.</div></div></details>
-</div><!--/deep--></section>
-
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t5.html" style="--tc:var(--c5)"><small>← Anterior</small><strong>T5 Transporte y dispersión</strong></a><a class="nx" href="t7.html" style="--tc:var(--c7)"><small>Siguiente →</small><strong>T7 Control</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t5.html" style="--tc:var(--c5)"><small>← Anterior</small><strong>T5 Transporte y dispersión</strong></a><a class="nx" href="t7.html" style="--tc:var(--c7)"><small>Siguiente →</small><strong>T7 Control</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

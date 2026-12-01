@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T8 Contaminación de suelos · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,69 +101,78 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" class="on" aria-current="page" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a aria-current="page" class="cur" href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T8 Contaminación de suelos</b><span class="np">9 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c4);--tcs:var(--c4s)">
-<div class="sh"><span class="badge" aria-hidden="true">T8</span><div class="shx"><p class="kick">Tema 8 · Suelos</p><h2 id="t8">Contaminación de suelos</h2><div class="tags"><span class="tag">18 págs</span><span class="tag">tecnologías in situ</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 222" role="img" aria-label="Perfil del suelo con foco contaminante, lixiviación y volatilización, y tres técnicas de descontaminación" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="380" height="40" rx="8" class="il-fill2" style="fill-opacity:.35"/><rect x="30" y="60" width="380" height="64" class="il-fill2" style="fill-opacity:.65"/><rect x="30" y="124" width="380" height="40" class="il-fill2" style="fill-opacity:.9"/><rect x="30" y="164" width="380" height="44" rx="8" class="il-venn" style="fill-opacity:.35"/><text x="40" y="44" class="il-txt-s" text-anchor="start">Horizonte superficial</text><text x="40" y="96" class="il-txt-s" text-anchor="start">Suelo (adsorción)</text><text x="40" y="148" class="il-txt-s" text-anchor="start">Zona no saturada</text><text x="40" y="190" class="il-txt" text-anchor="start">Acuífero</text><circle cx="200" cy="42" r="9" class="il-acc"/><text x="214" y="46" class="il-txt-s" text-anchor="start">foco</text><line x1="200" y1="54" x2="200.0" y2="154.6" class="il-arrow"/><polygon points="200,160 196.1,151.9 203.9,151.9" class="il-ah"/><text x="214" y="118" class="il-txt" text-anchor="start">lixiviación</text><line x1="150" y1="38" x2="150.0" y2="15.399999999999999" class="il-arrow"/><polygon points="150,10 153.9,18.1 146.1,18.1" class="il-ah"/><text x="160" y="14" class="il-txt-s" text-anchor="start">volatilización</text><circle cx="240" cy="80" r="5" class="il-acc" style="opacity:.5"/><circle cx="262" cy="96" r="5" class="il-acc" style="opacity:.5"/><circle cx="290" cy="84" r="5" class="il-acc" style="opacity:.5"/><circle cx="318" cy="104" r="5" class="il-acc" style="opacity:.5"/><circle cx="340" cy="88" r="5" class="il-acc" style="opacity:.5"/><text x="486" y="40" class="il-txt" text-anchor="start">Tres técnicas</text><rect x="460" y="56" width="230" height="44" rx="12" class="il-chip"/><text x="476" y="82" class="il-txt il-b" text-anchor="start">Ventilación</text><text x="676" y="82" class="il-txt-s" text-anchor="end">COVs</text><rect x="460" y="110" width="230" height="44" rx="12" class="il-chip"/><text x="476" y="136" class="il-txt il-b" text-anchor="start">Lavado</text><text x="676" y="136" class="il-txt-s" text-anchor="end">inorgánicos</text><rect x="460" y="164" width="230" height="44" rx="12" class="il-chip"/><text x="476" y="190" class="il-txt il-b" text-anchor="start">Landfarming</text><text x="676" y="190" class="il-txt-s" text-anchor="end">biodegradables</text></svg><figcaption>El contaminante se retiene por adsorción, se mueve sobre todo por lixiviación hacia el acuífero y puede volatilizarse. Cada técnica de limpieza encaja con un tipo de contaminante.</figcaption></figure>
-<div class="zero"><p class="ft">Lo esencial en 30 segundos</p>
+<div class="sh"><span aria-hidden="true" class="badge">T8</span><div class="shx"><p class="kick">Tema 8 · Suelos</p><h2 id="t8">Contaminación de suelos</h2><div class="tags"><span class="tag">18 págs</span><span class="tag">tecnologías in situ</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Contaminación natural y antrópica:</b> Natural o endógena Rocas con Cr, Ni, Cu o Mn que el agua lava y concentra en el suelo.</li><li><b>Suelos contaminados:</b> Un suelo contaminado acumula sustancias que afectan a la salud o al agua subterránea.</li></ul><div class="go"><a href="reels.html#r-t8-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Perfil del suelo con foco contaminante, lixiviación y volatilización, y tres técnicas de descontaminación" role="img" viewbox="0 0 720 222" xmlns="http://www.w3.org/2000/svg"><rect class="il-fill2" height="40" rx="8" style="fill-opacity:.35" width="380" x="30" y="20"></rect><rect class="il-fill2" height="64" style="fill-opacity:.65" width="380" x="30" y="60"></rect><rect class="il-fill2" height="40" style="fill-opacity:.9" width="380" x="30" y="124"></rect><rect class="il-venn" height="44" rx="8" style="fill-opacity:.35" width="380" x="30" y="164"></rect><text class="il-txt-s" text-anchor="start" x="40" y="44">Horizonte superficial</text><text class="il-txt-s" text-anchor="start" x="40" y="96">Suelo (adsorción)</text><text class="il-txt-s" text-anchor="start" x="40" y="148">Zona no saturada</text><text class="il-txt" text-anchor="start" x="40" y="190">Acuífero</text><circle class="il-acc" cx="200" cy="42" r="9"></circle><text class="il-txt-s" text-anchor="start" x="214" y="46">foco</text><line class="il-arrow" x1="200" x2="200.0" y1="54" y2="154.6"></line><polygon class="il-ah" points="200,160 196.1,151.9 203.9,151.9"></polygon><text class="il-txt" text-anchor="start" x="214" y="118">lixiviación</text><line class="il-arrow" x1="150" x2="150.0" y1="38" y2="15.399999999999999"></line><polygon class="il-ah" points="150,10 153.9,18.1 146.1,18.1"></polygon><text class="il-txt-s" text-anchor="start" x="160" y="14">volatilización</text><circle class="il-acc" cx="240" cy="80" r="5" style="opacity:.5"></circle><circle class="il-acc" cx="262" cy="96" r="5" style="opacity:.5"></circle><circle class="il-acc" cx="290" cy="84" r="5" style="opacity:.5"></circle><circle class="il-acc" cx="318" cy="104" r="5" style="opacity:.5"></circle><circle class="il-acc" cx="340" cy="88" r="5" style="opacity:.5"></circle><text class="il-txt" text-anchor="start" x="486" y="40">Tres técnicas</text><rect class="il-chip" height="44" rx="12" width="230" x="460" y="56"></rect><text class="il-txt il-b" text-anchor="start" x="476" y="82">Ventilación</text><text class="il-txt-s" text-anchor="end" x="676" y="82">COVs</text><rect class="il-chip" height="44" rx="12" width="230" x="460" y="110"></rect><text class="il-txt il-b" text-anchor="start" x="476" y="136">Lavado</text><text class="il-txt-s" text-anchor="end" x="676" y="136">inorgánicos</text><rect class="il-chip" height="44" rx="12" width="230" x="460" y="164"></rect><text class="il-txt il-b" text-anchor="start" x="476" y="190">Landfarming</text><text class="il-txt-s" text-anchor="end" x="676" y="190">biodegradables</text></svg><figcaption>El contaminante se retiene por adsorción, se mueve sobre todo por lixiviación hacia el acuífero y puede volatilizarse. Cada técnica de limpieza encaja con un tipo de contaminante.</figcaption></figure>
+<details class="fold"><summary>Lo esencial en 30 segundos <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Lo esencial en 30 segundos</p>
 <p class="lede">El <b>suelo</b> es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie (partículas minerales, materia orgánica, agua, aire y organismos vivos): es la <b>interfaz entre tierra, aire y agua</b>. Un <b>suelo contaminado</b> es aquel cuyas características se han alterado por componentes químicos peligrosos de origen humano, en una concentración que supone un <b>riesgo inaceptable</b> para la salud o el medio ambiente (Ley 7/2022 y RD 9/2005).</p>
-<p>El <b>nivel genérico de referencia (NGR)</b> es la concentración de una sustancia que no supera el riesgo máximo aceptable para la salud humana o los ecosistemas.</p></div>
+<p>El <b>nivel genérico de referencia (NGR)</b> es la concentración de una sustancia que no supera el riesgo máximo aceptable para la salud humana o los ecosistemas.</p></div></div></details>
 <h3>Cómo se degrada un suelo</h3>
 <div class="tw"><table>
 <tr><th>Tipo</th><th>Qué ocurre</th><th>Ejemplos</th></tr>
@@ -218,21 +224,22 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <li>Ventilación = <b>COVs ligeros</b> (gasolina); lavado = <b>inorgánicos</b>; landfarming = <b>biodegradables</b>.</li>
 <li>Quien declara un suelo contaminado es la <b>comunidad autónoma</b>, no el titular de la actividad.</li></ul></div>
 <!--manim:tm-t8--><figure class="fig manim-fig" id="anim-tm-t8"><p class="ft">Animación · Avance de un vertido en el suelo</p><div class="manim" data-anim="tm-t8"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t8-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t8-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Suelos contaminados</h4>
 <div class="box key deepnote"><b>Idea clave.</b> un suelo contaminado acumula sustancias que afectan a la salud o al agua subterránea. La contaminación puede venir de vertidos, fugas o actividades antiguas.</div>
 <ul><li><b>Vía de exposición</b>: contacto, inhalación o ingestión. Sin vía, no hay riesgo.</li><li><b>Movilidad</b>: un contaminante soluble se mueve con el agua y llega al acuífero.</li></ul>
 <details class="dem"><summary><span class="pn">∴</span>Técnicas de remediación</summary><div class="inner"><ul><li><b>Excavación y retirada</b>: rápida, pero cara y genera residuo.</li><li><b>Biorremediación</b>: microorganismos degradan el contaminante. Más lenta, más barata.</li><li><b>Contención</b>: barreras que impiden la movilidad, sin eliminar el contaminante.</li></ul>
 <div class="box trap deepnote"><b>Cuidado.</b> La remediación no siempre es la mejor opción. Un suelo sin vía de exposición puede no necesitar actuación inmediata.</div></div></details>
-</div><!--/deep--></section>
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t7.html" style="--tc:var(--c7)"><small>← Anterior</small><strong>T7 Control</strong></a><a class="nx" href="t10.html" style="--tc:var(--c3)"><small>Siguiente →</small><strong>T10 Residuos urbanos</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t7.html" style="--tc:var(--c7)"><small>← Anterior</small><strong>T7 Control</strong></a><a class="nx" href="t10.html" style="--tc:var(--c3)"><small>Siguiente →</small><strong>T10 Residuos urbanos</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

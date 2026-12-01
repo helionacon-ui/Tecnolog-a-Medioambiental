@@ -1,21 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>T10 Residuos urbanos · Tecnología Medioambiental</title>
-<meta name="description" content="Guía no oficial para preparar Tecnología Medioambiental.">
-
-
-
+<meta content="Guía no oficial para preparar Tecnología Medioambiental." name="description"/>
 <script>try{var t=localStorage.getItem('ma-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}</script>
 <script>
 window.MathJax={loader:{load:['ui/lazy']}, tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']] }, svg: { fontCache: 'global' } };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="assets/styles.css">
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<link href="assets/styles.css" rel="stylesheet"/>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -104,69 +101,78 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1565a8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Medioamb.">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#1565a8" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Medioamb." name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line,#d3dcdf);background:var(--surface,var(--card,#fff));color:var(--fg,#18232b);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted,#5b6660)">Proyecto iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time> · Última actualización: <time datetime="2026-11-09">9 de noviembre de 2026</time></p></div>
-<button class="theme" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">◐ Tema</button>
-<a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<button aria-label="Cambiar entre tema claro y oscuro" class="theme" id="theme" type="button">◐ Tema</button>
+<a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav class="toc" aria-label="Índice">
-  <div class="grp">Inicio</div>
-  <a class="home" href="index.html">Portada</a>
-  <div class="grp">Empezar</div>
-  <a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
-  <div class="grp">Agua</div>
-  <a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
-  <a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
-  <a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
-  <a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
-  <div class="grp">Aire</div>
-  <a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
-  <a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
-  <a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
-  <div class="grp">Suelos y residuos</div>
-  <a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
-  <a href="t10.html" class="on" aria-current="page" style="--tc:var(--c3)">T10 Residuos urbanos</a>
-  <a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
-  <div class="grp">Gestión ambiental</div>
-  <a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
-  <a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
-  <div class="grp">Practicar</div>
-  <a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
-  <a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
-  <a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
-  <a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
-  <a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
-  <a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
-  <div class="grp">Consultar</div>
-  <a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
-  <a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
-  <a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="empezar.html" style="--tc:var(--c0)">Empieza aquí</a>
+<a href="plan.html" style="--tc:var(--c0)">Plan de estudio</a>
+<div class="grp">Agua</div>
+<a href="t1.html" style="--tc:var(--c1)">T1 Introducción y legislación</a>
+<a href="t2.html" style="--tc:var(--c2)">T2 Contaminantes y parámetros</a>
+<a href="t3.html" style="--tc:var(--c3)">T3 Potabilización y membranas</a>
+<a href="t4.html" style="--tc:var(--c4)">T4 Depuración y reutilización</a>
+<div class="grp">Aire</div>
+<a href="t5.html" style="--tc:var(--c5)">T5 Transporte y dispersión</a>
+<a href="t6.html" style="--tc:var(--c6)">T6 Medida</a>
+<a href="t7.html" style="--tc:var(--c7)">T7 Control</a>
+<div class="grp">Suelos y residuos</div>
+<a href="t8.html" style="--tc:var(--c4)">T8 Contaminación de suelos</a>
+<a aria-current="page" class="cur" href="t10.html" style="--tc:var(--c3)">T10 Residuos urbanos</a>
+<a href="t11.html" style="--tc:var(--c5)">T11 Residuos peligrosos, RAEE y pilas</a>
+<div class="grp">Gestión ambiental</div>
+<a href="t12.html" style="--tc:var(--c6)">T12 Evaluación de impacto ambiental</a>
+<a href="t13.html" style="--tc:var(--c2)">T13 Gestión ambiental, ACV y huella de carbono</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c0)">Formulario</a>
+<a href="glosario.html" style="--tc:var(--c0)">Glosario</a>
+<div class="grp">Practicar</div>
+<a href="problemas.html" style="--tc:var(--c8)">Problemas resueltos</a>
+<a href="autoevaluacion.html" style="--tc:var(--c8)">Autoevaluación</a>
+<a href="banco.html" style="--tc:var(--c5)">Preguntas de años anteriores</a>
+<a href="test2p.html" style="--tc:var(--c6)">Test de los temas 8, 10 a 13</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="parcial-2024.html" style="--tc:var(--c8)">Primer parcial 2024 resuelto</a>
+<a href="simulador.html" style="--tc:var(--c1)">Simulador de examen</a>
 </nav>
 <div style="min-width:0">
 <div class="crumb"><a href="index.html">Tecnología Medioambiental</a><span class="sep">/</span><b>T10 Residuos urbanos</b><span class="np">10 / 21</span></div>
 <main class="page">
 <section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
-<div class="sh"><span class="badge" aria-hidden="true">T10</span><div class="shx"><p class="kick">Tema 10 · Residuos</p><h2 id="t10">Gestión y tratamiento de residuos urbanos</h2><div class="tags"><span class="tag">39 págs</span><span class="tag">incineración y vertedero</span></div></div></div><figure class="illus"><svg viewBox="0 0 720 222" role="img" aria-label="Jerarquía de gestión de residuos en cinco niveles" xmlns="http://www.w3.org/2000/svg"><rect x="80.0" y="14" width="560" height="34" rx="10" style="fill:var(--c1s);stroke:var(--c1);stroke-width:1.6"/><text x="360" y="36" class="il-txt" text-anchor="middle">1 · Prevención</text><rect x="120.0" y="54" width="480" height="34" rx="10" style="fill:var(--c2s);stroke:var(--c2);stroke-width:1.6"/><text x="360" y="76" class="il-txt" text-anchor="middle">2 · Reutilización</text><rect x="160.0" y="94" width="400" height="34" rx="10" style="fill:var(--c3s);stroke:var(--c3);stroke-width:1.6"/><text x="360" y="116" class="il-txt" text-anchor="middle">3 · Reciclado</text><rect x="200.0" y="134" width="320" height="34" rx="10" style="fill:var(--c4s);stroke:var(--c4);stroke-width:1.6"/><text x="360" y="156" class="il-txt" text-anchor="middle">4 · Valorización</text><rect x="240.0" y="174" width="240" height="34" rx="10" style="fill:var(--c5s);stroke:var(--c5);stroke-width:1.6"/><text x="360" y="196" class="il-txt" text-anchor="middle">5 · Eliminación</text><text x="660" y="30" class="il-txt-s" text-anchor="end">más deseable</text><text x="660" y="196" class="il-txt-s" text-anchor="end">menos deseable</text></svg><figcaption>Se prefiere siempre el escalón más alto posible: prevenir, reutilizar, reciclar, valorizar y, solo al final, eliminar.</figcaption></figure>
-<div class="zero"><p class="ft">Jerarquía de gestión de residuos (Ley 7/2022, art. 8)</p>
+<div class="sh"><span aria-hidden="true" class="badge">T10</span><div class="shx"><p class="kick">Tema 10 · Residuos</p><h2 id="t10">Gestión y tratamiento de residuos urbanos</h2><div class="tags"><span class="tag">39 págs</span><span class="tag">incineración y vertedero</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Jerarquía de gestión de residuos (Ley 7/2022, art. 8):</b> El PEMAR 2024-2035 es el plan estatal vigente.</li><li><b>Separación y procesamiento:</b> Plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6 PS · 7 otros laminados.</li><li><b>Residuos urbanos:</b> Los residuos urbanos incluyen los domésticos y los asimilables.</li></ul><div class="go"><a href="reels.html#r-t10-1">▶ Reels del tema →</a></div></div><figure class="illus"><svg aria-label="Jerarquía de gestión de residuos en cinco niveles" role="img" viewbox="0 0 720 222" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="10" style="fill:var(--c1s);stroke:var(--c1);stroke-width:1.6" width="560" x="80.0" y="14"></rect><text class="il-txt" text-anchor="middle" x="360" y="36">1 · Prevención</text><rect height="34" rx="10" style="fill:var(--c2s);stroke:var(--c2);stroke-width:1.6" width="480" x="120.0" y="54"></rect><text class="il-txt" text-anchor="middle" x="360" y="76">2 · Reutilización</text><rect height="34" rx="10" style="fill:var(--c3s);stroke:var(--c3);stroke-width:1.6" width="400" x="160.0" y="94"></rect><text class="il-txt" text-anchor="middle" x="360" y="116">3 · Reciclado</text><rect height="34" rx="10" style="fill:var(--c4s);stroke:var(--c4);stroke-width:1.6" width="320" x="200.0" y="134"></rect><text class="il-txt" text-anchor="middle" x="360" y="156">4 · Valorización</text><rect height="34" rx="10" style="fill:var(--c5s);stroke:var(--c5);stroke-width:1.6" width="240" x="240.0" y="174"></rect><text class="il-txt" text-anchor="middle" x="360" y="196">5 · Eliminación</text><text class="il-txt-s" text-anchor="end" x="660" y="30">más deseable</text><text class="il-txt-s" text-anchor="end" x="660" y="196">menos deseable</text></svg><figcaption>Se prefiere siempre el escalón más alto posible: prevenir, reutilizar, reciclar, valorizar y, solo al final, eliminar.</figcaption></figure>
+<details class="fold"><summary>Jerarquía de gestión de residuos (Ley 7/2022, art. 8) <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Jerarquía de gestión de residuos (Ley 7/2022, art. 8)</p>
 <ol><li><b>Prevención</b>: «el mejor residuo es el que no se produce».</li><li><b>Preparación para la reutilización</b>.</li><li><b>Reciclado</b> (incluye compostaje y biometanización, <i>no</i> la incineración con recuperación de energía).</li><li><b>Otro tipo de valorización</b>, incluida la energética.</li><li><b>Eliminación</b> (vertedero, entre otras).</li></ol>
-<p class="lede">El PEMAR 2024-2035 es el plan estatal vigente. Cada español genera unos <b>442 kg/hab·año</b> de residuos, un 9 % menos que la media de la UE.</p></div>
+<p class="lede">El PEMAR 2024-2035 es el plan estatal vigente. Cada español genera unos <b>442 kg/hab·año</b> de residuos, un 9 % menos que la media de la UE.</p></div></div></details>
 <h3>Tipos de residuo (Ley 7/2022)</h3>
 <div class="tw"><table>
 <tr><th>Tipo</th><th>Definición breve</th></tr>
@@ -270,20 +276,21 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <li>Vertedero de peligrosos: espesor ≥ <b>5 m</b>; no peligrosos e inertes: ≥ 1 m. Inertes: k ≤ <b>10⁻⁷</b>.</li>
 <li>Sin separación en origen no hay compost sino <b>material bioestabilizado</b>.</li></ul></div>
 <!--manim:tm-t10--><figure class="fig manim-fig" id="anim-tm-t10"><p class="ft">Animación · Jerarquía de residuos</p><div class="manim" data-anim="tm-t10"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t10-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--deep--><details class="fold" id="t10-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Residuos urbanos</h4>
 <p>Los residuos urbanos incluyen los domésticos y los asimilables. Su gestión incluye recogida selectiva, transporte, tratamiento y eliminación.</p>
 <ul><li><b>Recogida selectiva</b>: separa papel, envases, orgánico y vidrio.</li><li><b>Compostaje</b> y <b>digestión anaerobia</b> para la fracción orgánica.</li><li><b>Vertedero controlado</b>: con impermeabilización, captación de lixiviados y de biogás.</li></ul>
 <div class="box trap deepnote"><b>Cuidado.</b> El vertedero genera lixiviado y biogás durante décadas. Su control continúa mucho después de cerrarse.</div>
-</div><!--/deep--></section>
-
-<nav class="pn" aria-label="Páginas"><a class="pv" href="t8.html" style="--tc:var(--c4)"><small>← Anterior</small><strong>T8 Contaminación de suelos</strong></a><a class="nx" href="t11.html" style="--tc:var(--c5)"><small>Siguiente →</small><strong>T11 Residuos peligrosos, RAEE y pilas</strong></a></nav>
+</div><!--/deep--></div></details></section>
+<nav aria-label="Páginas" class="pn"><a class="pv" href="t8.html" style="--tc:var(--c4)"><small>← Anterior</small><strong>T8 Contaminación de suelos</strong></a><a class="nx" href="t11.html" style="--tc:var(--c5)"><small>Siguiente →</small><strong>T11 Residuos peligrosos, RAEE y pilas</strong></a></nav>
 </main>
 <p class="sitefoot">Guía no oficial. Proyecto personal de estudio iniciado el <time datetime="2026-11-05">5 de noviembre de 2026</time>.</p>
 </div>
 </div>
 <script src="assets/app.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>
