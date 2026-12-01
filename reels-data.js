@@ -56,16 +56,22 @@ window.REELS = [
 "say": "Vamos con taxonomía europea y desarrollo sostenible. Informe Brundtland (1987) «Nuestro futuro común». Acuña desarrollo sostenible : satisfacer las necesidades actuales sin comprometer las de las generaciones futuras."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Taxonomía europea y desarrollo…",
 "items": [
-"Herramientas de gestión : de la actividad completa → Sistemas de Gestión Medioambiental (SGMA)…",
+"Herramientas de gestión : de la actividad completa → Sistemas de Gestión…",
 "Proyectos y obras requieren estudio de impacto ambiental.",
-"Reglamento UE 2025/40 (envases, PPWR) : todos los envases reciclables en 2030, entre 30 y 35 %…"
+"Reglamento UE 2025/40 (envases, PPWR) : todos los envases reciclables en 2030…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: herramientas de gestión : de la actividad completa → Sistemas de Gestión Medioambiental (SGMA) y auditorías; de un producto → Análisis del Ciclo de Vida (ACV) y etiquetado ecológico. La segunda: proyectos y obras requieren estudio de impacto ambiental. Y la tercera: reglamento UE 2025/40 (envases, PPWR) : todos los envases reciclables en 2030, entre 30 y 35 % de plástico reciclado mínimo, espacio vacío máx."
+"say": "La primera idea es esta: herramientas de gestión : de la actividad completa → Sistemas de Gestión Medioambiental (SGMA) y auditorías; de un producto → Análisis del Ciclo de Vida (ACV) y etiquetado ecológico. La segunda: proyectos y obras requieren estudio de impacto ambiental. Y la tercera: reglamento UE 2025/40 (envases, PPWR) : todos los envases reciclables en 2030, entre 30 y 35 % de plástico reciclado mínimo, espacio vacío máx.",
+"_head": "En pocas ideas",
+"_items": [
+"Herramientas de gestión : de la actividad completa → Sistemas de Gestión Medioambiental (SGMA)…",
+"Proyectos y obras requieren estudio de impacto ambiental.",
+"Reglamento UE 2025/40 (envases, PPWR) : todos los envases reciclables en 2030, entre 30 y 35 %…"
+]
 },
 {
 "t": "end",
@@ -95,15 +101,20 @@ window.REELS = [
 "say": "Vamos con agenda 2030 y ODS. Septiembre de 2015, ONU, más de 150 jefes de Estado y de Gobierno. 17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente obligatorios."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Agenda 2030 y ODS",
 "items": [
 "Septiembre de 2015, ONU, más de 150 jefes de Estado y de Gobierno.",
-"17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente obligatorios ."
+"17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: septiembre de 2015, ONU, más de 150 jefes de Estado y de Gobierno. La segunda: 17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente obligatorios."
+"say": "La primera idea es esta: septiembre de 2015, ONU, más de 150 jefes de Estado y de Gobierno. La segunda: 17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente obligatorios.",
+"_head": "En pocas ideas",
+"_items": [
+"Septiembre de 2015, ONU, más de 150 jefes de Estado y de Gobierno.",
+"17 ODS en vigor desde el 1-1-2016, de aplicación universal y no jurídicamente obligatorios ."
+]
 },
 {
 "t": "end",
@@ -171,6 +182,14 @@ window.REELS = [
 "d": 6,
 "cap": "La tecnología medioambiental busca prevenir, medir y corregir los impactos de las actividades humanas sobre el aire, el…",
 "say": "Vamos con qué es la tecnología medioambiental. La tecnología medioambiental busca prevenir, medir y corregir los impactos de las actividades humanas sobre el aire, el agua, el suelo y los seres vivos."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los instrumentos legales de la UE se ordenan por su fuerza jurídica; el desarrollo sostenible exige equilibrar lo ambiental, lo social y lo económico.",
+"say": "Mira esta figura del tema. Los instrumentos legales de la UE se ordenan por su fuerza jurídica; el desarrollo sostenible exige equilibrar lo ambiental, lo social y lo económico."
 },
 {
 "t": "steps",
@@ -414,6 +433,14 @@ window.REELS = [
 "say": "Vamos con prácticas de laboratorio que se preguntan."
 },
 {
+"t": "img",
+"src": "reels-img/t2-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La DBO mide el oxígeno que consumen los microorganismos al degradar la materia orgánica; se toma a 5 días (DBO₅). La curva sigue una cinética de…",
+"say": "Mira esta figura del tema. La DBO mide el oxígeno que consumen los microorganismos al degradar la materia orgánica; se toma a 5 días (DBO₅). La curva sigue una cinética de primer orden."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -517,16 +544,22 @@ window.REELS = [
 "say": "Vamos con la ETAP en una línea. Pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) → tratamiento estándar (coagulación-floculación → sedimentación → filtración) → desinfección → fluoración. Las tecnologías de membrana se usan como pretratamiento o para agua de muy alta pureza."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La ETAP en una línea",
 "items": [
-"Pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) → tratamiento…",
+"Pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) →…",
 "Más una línea de fangos.",
-"Las tecnologías de membrana se usan como pretratamiento o para agua de muy alta pureza."
+"Las tecnologías de membrana se usan como pretratamiento o para agua de muy alta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) → tratamiento estándar (coagulación-floculación → sedimentación → filtración) → desinfección → fluoración. La segunda: más una línea de fangos. Y la tercera: las tecnologías de membrana se usan como pretratamiento o para agua de muy alta pureza."
+"say": "La primera idea es esta: pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) → tratamiento estándar (coagulación-floculación → sedimentación → filtración) → desinfección → fluoración. La segunda: más una línea de fangos. Y la tercera: las tecnologías de membrana se usan como pretratamiento o para agua de muy alta pureza.",
+"_head": "En pocas ideas",
+"_items": [
+"Pretratamiento: (almacenamiento, desbaste, aireación, pretratamiento químico) → tratamiento…",
+"Más una línea de fangos.",
+"Las tecnologías de membrana se usan como pretratamiento o para agua de muy alta pureza."
+]
 },
 {
 "t": "end",
@@ -608,16 +641,22 @@ window.REELS = [
 "say": "Vamos con sedimentación y decantadores. Separación sólido-líquido por gravedad. Es complementaria de la filtración (esta retiene lo de densidad parecida al agua)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Sedimentación y decantadores",
 "items": [
 "Separación sólido-líquido por gravedad.",
-"Es complementaria de la filtración (esta retiene lo de densidad parecida al agua).",
-"Los decantadores del curso son de flujo vertical ascendente y contacto de fangos : conservar…"
+"Es complementaria de la filtración (esta retiene lo de densidad parecida al…",
+"Los decantadores del curso son de flujo vertical ascendente y contacto de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: separación sólido-líquido por gravedad. La segunda: es complementaria de la filtración (esta retiene lo de densidad parecida al agua). Y la tercera: los decantadores del curso son de flujo vertical ascendente y contacto de fangos : conservar fango en el agua aumenta la concentración y, por Smoluchowski, los choques."
+"say": "La primera idea es esta: separación sólido-líquido por gravedad. La segunda: es complementaria de la filtración (esta retiene lo de densidad parecida al agua). Y la tercera: los decantadores del curso son de flujo vertical ascendente y contacto de fangos : conservar fango en el agua aumenta la concentración y, por Smoluchowski, los choques.",
+"_head": "En pocas ideas",
+"_items": [
+"Separación sólido-líquido por gravedad.",
+"Es complementaria de la filtración (esta retiene lo de densidad parecida al agua).",
+"Los decantadores del curso son de flujo vertical ascendente y contacto de fangos : conservar…"
+]
 },
 {
 "t": "end",
@@ -737,6 +776,14 @@ window.REELS = [
 "say": "Vamos con ósmosis inversa (OI). Nomenclatura Aportación (alimentación, feed): caudal que entra. Permeado (producto): agua desalada."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Una ETAP convencional elimina primero lo grueso y lo coloidal, después filtra y por último desinfecta. La ósmosis inversa se usa cuando hay que…",
+"say": "Mira esta figura del tema. Una ETAP convencional elimina primero lo grueso y lo coloidal, después filtra y por último desinfecta. La ósmosis inversa se usa cuando hay que desalar."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -841,15 +888,20 @@ window.REELS = [
 "say": "Vamos con la EDAR en una línea. Pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor biológico (fangos activos) → decantador secundario → desinfección. Los fangos se espesan, se digieren y se deshidratan."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La EDAR en una línea",
 "items": [
-"Pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor…",
+"Pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h)…",
 "Los fangos se espesan, se digieren y se deshidratan ."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor biológico (fangos activos) → decantador secundario → desinfección. La segunda: los fangos se espesan, se digieren y se deshidratan."
+"say": "La primera idea es esta: pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor biológico (fangos activos) → decantador secundario → desinfección. La segunda: los fangos se espesan, se digieren y se deshidratan.",
+"_head": "En pocas ideas",
+"_items": [
+"Pretratamiento: (desbaste → desarenado → grasas) → decantación primaria (~2 h) → reactor…",
+"Los fangos se espesan, se digieren y se deshidratan ."
+]
 },
 {
 "t": "end",
@@ -918,16 +970,22 @@ window.REELS = [
 "say": "Vamos con fangos activos: parámetros de diseño. Decantador secundario V_{ASC}=Q/S (m³/m²·h) · C_{S}=QX/S (kg SS/m²·h). Se calculan con el caudal punta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Fangos activos: parámetros de…",
 "items": [
-"Arden y Lockett (1913): aire + fango preformado (15–25 %) estabilizan el agua en 6 h.",
-"El contenido del reactor es el licor mezcla ; la biomasa se expresa como SSVLM (X), el 70–80 %…",
+"Arden y Lockett (1913): aire + fango preformado (15–25 %) estabilizan el agua…",
+"El contenido del reactor es el licor mezcla ; la biomasa se expresa como SSVLM…",
 "Sustrato = DBO₅ (S_{0} entrada, S_{f} salida)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: arden y Lockett (1913): aire + fango preformado (15–25 %) estabilizan el agua en 6 h. La segunda: el contenido del reactor es el licor mezcla; la biomasa se expresa como SSVLM (X), el 70–80 % de los SST del licor. Y la tercera: sustrato = DBO₅ (S_{0} entrada, S_{f} salida)."
+"say": "La primera idea es esta: arden y Lockett (1913): aire + fango preformado (15–25 %) estabilizan el agua en 6 h. La segunda: el contenido del reactor es el licor mezcla; la biomasa se expresa como SSVLM (X), el 70–80 % de los SST del licor. Y la tercera: sustrato = DBO₅ (S_{0} entrada, S_{f} salida).",
+"_head": "En pocas ideas",
+"_items": [
+"Arden y Lockett (1913): aire + fango preformado (15–25 %) estabilizan el agua en 6 h.",
+"El contenido del reactor es el licor mezcla ; la biomasa se expresa como SSVLM (X), el 70–80 %…",
+"Sustrato = DBO₅ (S_{0} entrada, S_{f} salida)."
+]
 },
 {
 "t": "text",
@@ -963,6 +1021,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con tratamiento de fangos."
+},
+{
+"t": "img",
+"src": "reels-img/t4-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La línea de agua elimina sólidos y materia orgánica; los fangos que se generan siguen su propia línea de espesamiento, digestión y deshidratación.",
+"say": "Mira esta figura del tema. La línea de agua elimina sólidos y materia orgánica; los fangos que se generan siguen su propia línea de espesamiento, digestión y deshidratación."
 },
 {
 "t": "steps",
@@ -1182,15 +1248,20 @@ window.REELS = [
 "say": "Vamos con estabilidad atmosférica. Inversión por radiación Noches despejadas de invierno: el suelo se enfría. Altura < 500 m, en la capa baja → importante para la contaminación local."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Estabilidad atmosférica",
 "items": [
 "Una parcela de aire que sube se expande adiabáticamente y se enfría.",
-"La tasa de cambio es el negativo del gradiente de temperatura con la altura, -dT/dz."
+"La tasa de cambio es el negativo del gradiente de temperatura con la altura…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una parcela de aire que sube se expande adiabáticamente y se enfría. La segunda: la tasa de cambio es el negativo del gradiente de temperatura con la altura, -dT/dz."
+"say": "La primera idea es esta: una parcela de aire que sube se expande adiabáticamente y se enfría. La segunda: la tasa de cambio es el negativo del gradiente de temperatura con la altura, -dT/dz.",
+"_head": "En pocas ideas",
+"_items": [
+"Una parcela de aire que sube se expande adiabáticamente y se enfría.",
+"La tasa de cambio es el negativo del gradiente de temperatura con la altura, -dT/dz."
+]
 },
 {
 "t": "end",
@@ -1220,6 +1291,14 @@ window.REELS = [
 "say": "Vamos con modelo gaussiano de dispersión. Eje del penacho (y=0): se elimina el primer exponencial. Fuente puntual, régimen estacionario."
 },
 {
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La forma del penacho delata la estabilidad del aire: inestable (looping), neutra (coning) y estable (fanning). Es la base del modelo gaussiano.",
+"say": "Mira esta figura del tema. La forma del penacho delata la estabilidad del aire: inestable (looping), neutra (coning) y estable (fanning). Es la base del modelo gaussiano."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1233,16 +1312,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Hipótesis : viento uniforme y distinto de cero, constante en dirección e intensidad con la altura; flujo homogéneo sobre terreno plano; contaminantes inertes; reflexión perfecta en el suelo. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Modelo gaussiano de dispersión",
 "items": [
-"Hipótesis : viento uniforme y distinto de cero, constante en dirección e intensidad con la…",
+"Hipótesis : viento uniforme y distinto de cero, constante en dirección e…",
 "Altura efectiva: h_{e}=h_{s}+Δ h (altura de la chimenea + sobreelevación).",
 "Q en g/s, U velocidad del viento."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: hipótesis : viento uniforme y distinto de cero, constante en dirección e intensidad con la altura; flujo homogéneo sobre terreno plano; contaminantes inertes; reflexión perfecta en el suelo. La segunda: altura efectiva: h_{e}=h_{s}+Δ h (altura de la chimenea + sobreelevación). Y la tercera: Q en g/s, U velocidad del viento."
+"say": "La primera idea es esta: hipótesis : viento uniforme y distinto de cero, constante en dirección e intensidad con la altura; flujo homogéneo sobre terreno plano; contaminantes inertes; reflexión perfecta en el suelo. La segunda: altura efectiva: h_{e}=h_{s}+Δ h (altura de la chimenea + sobreelevación). Y la tercera: Q en g/s, U velocidad del viento.",
+"_head": "En pocas ideas",
+"_items": [
+"Hipótesis : viento uniforme y distinto de cero, constante en dirección e intensidad con la…",
+"Altura efectiva: h_{e}=h_{s}+Δ h (altura de la chimenea + sobreelevación).",
+"Q en g/s, U velocidad del viento."
+]
 },
 {
 "t": "tex",
@@ -1283,15 +1368,20 @@ window.REELS = [
 "say": "Vamos con concentración a nivel del suelo, paso a paso. Para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la fórmula gaussiana con σ_y y σ_z de la clase de estabilidad. La figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Concentración a nivel del…",
 "items": [
-"Para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la…",
-"La figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método."
+"Para una fuente puntual, la concentración en el eje del penacho a nivel del…",
+"La figura resuelve un ejemplo ilustrativo con datos inventados para practicar…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la fórmula gaussiana con σ_y y σ_z de la clase de estabilidad. La segunda: la figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método."
+"say": "La primera idea es esta: para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la fórmula gaussiana con σ_y y σ_z de la clase de estabilidad. La segunda: la figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método.",
+"_head": "En pocas ideas",
+"_items": [
+"Para una fuente puntual, la concentración en el eje del penacho a nivel del suelo sale de la…",
+"La figura resuelve un ejemplo ilustrativo con datos inventados para practicar el método."
+]
 },
 {
 "t": "text",
@@ -1328,16 +1418,22 @@ window.REELS = [
 "say": "Vamos con índice Nacional de Calidad del Aire (ICA). Orden TEC/351/2019, basado en el RD 102/2011. Usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂; el valor final de la estación lo marca el contaminante con la peor categoría."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Índice Nacional de Calidad del…",
 "items": [
 "Orden TEC/351/2019, basado en el RD 102/2011.",
-"Usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂ ; el valor final de la estación lo marca el contaminante con la…",
-"Categoría 3 afecta ya a grupos sensibles; la 4 recomienda reducir actividades intensas al aire…"
+"Usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂ ; el valor final de la estación lo marca el…",
+"Categoría 3 afecta ya a grupos sensibles; la 4 recomienda reducir actividades…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: orden TEC/351/2019, basado en el RD 102/2011. La segunda: usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂; el valor final de la estación lo marca el contaminante con la peor categoría. Y la tercera: categoría 3 afecta ya a grupos sensibles; la 4 recomienda reducir actividades intensas al aire libre."
+"say": "La primera idea es esta: orden TEC/351/2019, basado en el RD 102/2011. La segunda: usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂; el valor final de la estación lo marca el contaminante con la peor categoría. Y la tercera: categoría 3 afecta ya a grupos sensibles; la 4 recomienda reducir actividades intensas al aire libre.",
+"_head": "En pocas ideas",
+"_items": [
+"Orden TEC/351/2019, basado en el RD 102/2011.",
+"Usa PM₁₀, PM₂,₅, O₃, NO₂ y SO₂ ; el valor final de la estación lo marca el contaminante con la…",
+"Categoría 3 afecta ya a grupos sensibles; la 4 recomienda reducir actividades intensas al aire…"
+]
 },
 {
 "t": "text",
@@ -1430,16 +1526,22 @@ window.REELS = [
 "say": "Vamos con lo esencial. Métodos continuos (captación y análisis automático en el punto) frente a discontinuos (captar, llevar al laboratorio y analizar). Ambos sirven para emisión e inmisión."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lo esencial",
 "items": [
-"Métodos continuos (captación y análisis automático en el punto) frente a discontinuos (captar…",
+"Métodos continuos (captación y análisis automático en el punto) frente a…",
 "Ambos sirven para emisión e inmisión.",
-"La mayoría de analizadores de referencia para gases son ópticos ; aprende la pareja…"
+"La mayoría de analizadores de referencia para gases son ópticos ; aprende la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: métodos continuos (captación y análisis automático en el punto) frente a discontinuos (captar, llevar al laboratorio y analizar). La segunda: ambos sirven para emisión e inmisión. Y la tercera: la mayoría de analizadores de referencia para gases son ópticos; aprende la pareja contaminante ↔ técnica."
+"say": "La primera idea es esta: métodos continuos (captación y análisis automático en el punto) frente a discontinuos (captar, llevar al laboratorio y analizar). La segunda: ambos sirven para emisión e inmisión. Y la tercera: la mayoría de analizadores de referencia para gases son ópticos; aprende la pareja contaminante ↔ técnica.",
+"_head": "En pocas ideas",
+"_items": [
+"Métodos continuos (captación y análisis automático en el punto) frente a discontinuos (captar…",
+"Ambos sirven para emisión e inmisión.",
+"La mayoría de analizadores de referencia para gases son ópticos ; aprende la pareja…"
+]
 },
 {
 "t": "end",
@@ -1597,15 +1699,20 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Normativa : no hay límite europeo de ruido de instalaciones industriales (solo para vehículos, aeronaves y máquinas); la IPPC (Ley 16/2002) lo incluye en los permisos. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ruido",
 "items": [
-"Normativa : no hay límite europeo de ruido de instalaciones industriales (solo para vehículos…",
+"Normativa : no hay límite europeo de ruido de instalaciones industriales (solo…",
 "Día: 7–22 h; noche: 22–7 h (Decreto 48/1998)."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: normativa : no hay límite europeo de ruido de instalaciones industriales (solo para vehículos, aeronaves y máquinas); la IPPC (Ley 16/2002) lo incluye en los permisos. La segunda: día: 7–22 h; noche: 22–7 h (Decreto 48/1998)."
+"say": "La primera idea es esta: normativa : no hay límite europeo de ruido de instalaciones industriales (solo para vehículos, aeronaves y máquinas); la IPPC (Ley 16/2002) lo incluye en los permisos. La segunda: día: 7–22 h; noche: 22–7 h (Decreto 48/1998).",
+"_head": "En pocas ideas",
+"_items": [
+"Normativa : no hay límite europeo de ruido de instalaciones industriales (solo para vehículos…",
+"Día: 7–22 h; noche: 22–7 h (Decreto 48/1998)."
+]
 },
 {
 "t": "end",
@@ -1686,6 +1793,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un dato aislado no sirve para decidir.",
 "say": "Vamos con muestreo y medida. Una medida ambiental es válida si el muestreo es representativo del lugar y del tiempo. Un dato aislado no sirve para decidir."
+},
+{
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Medir bien exige una cadena completa, desde la toma de muestra hasta el registro. El ruido se expresa en dB(A), una escala logarítmica.",
+"say": "Mira esta figura del tema. Medir bien exige una cadena completa, desde la toma de muestra hasta el registro. El ruido se expresa en dB(A), una escala logarítmica."
 },
 {
 "t": "steps",
@@ -1852,16 +1967,30 @@ window.REELS = [
 "say": "Vamos con zonas de bajas emisiones (ZBE). Ley 7/2021 de cambio climático. Obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los de más de 20.000 que superen los niveles de calidad del aire."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada equipo se elige según el tamaño de partícula y el contaminante: el ciclón separa por fuerza centrífuga, el filtro de mangas retiene en un tejido…",
+"say": "Mira esta figura del tema. Cada equipo se elige según el tamaño de partícula y el contaminante: el ciclón separa por fuerza centrífuga, el filtro de mangas retiene en un tejido y el lavador arrastra con líquido."
+},
+{
+"t": "mapa",
+"head": "Zonas de bajas emisiones (ZBE)",
 "items": [
 "Ley 7/2021 de cambio climático.",
-"Obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los de más de…",
-"Restringen el acceso de los vehículos más contaminantes según la etiqueta: cero emisiones…"
+"Obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los…",
+"Restringen el acceso de los vehículos más contaminantes según la etiqueta: cero…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: ley 7/2021 de cambio climático. La segunda: obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los de más de 20.000 que superen los niveles de calidad del aire. Y la tercera: restringen el acceso de los vehículos más contaminantes según la etiqueta: cero emisiones, ECO, C y B."
+"say": "La primera idea es esta: ley 7/2021 de cambio climático. La segunda: obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los de más de 20.000 que superen los niveles de calidad del aire. Y la tercera: restringen el acceso de los vehículos más contaminantes según la etiqueta: cero emisiones, ECO, C y B.",
+"_head": "En pocas ideas",
+"_items": [
+"Ley 7/2021 de cambio climático.",
+"Obligatorias desde 1-1-2023 en municipios de más de 50.000 habitantes y en los de más de…",
+"Restringen el acceso de los vehículos más contaminantes según la etiqueta: cero emisiones…"
+]
 },
 {
 "t": "text",
@@ -1954,16 +2083,22 @@ window.REELS = [
 "say": "Vamos con lo esencial en 30 segundos. El suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie (partículas minerales, materia orgánica, agua, aire y organismos vivos): es la interfaz entre tierra, aire y agua. Un suelo contaminado es aquel cuyas características se han alterado por componentes químicos peligrosos de origen humano, en una concentración que supone un riesgo inaceptable para la salud o el medio ambiente (Ley 7/2022 y RD 9/2005)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lo esencialegundos",
 "items": [
-"El suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie…",
-"Un suelo contaminado es aquel cuyas características se han alterado por componentes químicos…",
-"El nivel genérico de referencia (NGR) es la concentración de una sustancia que no supera el…"
+"El suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y…",
+"Un suelo contaminado es aquel cuyas características se han alterado por…",
+"El nivel genérico de referencia (NGR) es la concentración de una sustancia que…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie (partículas minerales, materia orgánica, agua, aire y organismos vivos): es la interfaz entre tierra, aire y agua. La segunda: un suelo contaminado es aquel cuyas características se han alterado por componentes químicos peligrosos de origen humano, en una concentración que supone un riesgo inaceptable para la salud o el medio ambiente (Ley 7/2022 y RD 9/2005). Y la tercera: el nivel genérico de referencia (NGR) es la concentración de una sustancia que no supera el riesgo máximo aceptable para la salud humana o los ecosistemas."
+"say": "La primera idea es esta: el suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie (partículas minerales, materia orgánica, agua, aire y organismos vivos): es la interfaz entre tierra, aire y agua. La segunda: un suelo contaminado es aquel cuyas características se han alterado por componentes químicos peligrosos de origen humano, en una concentración que supone un riesgo inaceptable para la salud o el medio ambiente (Ley 7/2022 y RD 9/2005). Y la tercera: el nivel genérico de referencia (NGR) es la concentración de una sustancia que no supera el riesgo máximo aceptable para la salud humana o los ecosistemas.",
+"_head": "En pocas ideas",
+"_items": [
+"El suelo es la capa superior de la corteza terrestre, entre el lecho rocoso y la superficie…",
+"Un suelo contaminado es aquel cuyas características se han alterado por componentes químicos…",
+"El nivel genérico de referencia (NGR) es la concentración de una sustancia que no supera el…"
+]
 },
 {
 "t": "end",
@@ -2066,6 +2201,14 @@ window.REELS = [
 "say": "Vamos con suelos contaminados. Un suelo contaminado acumula sustancias que afectan a la salud o al agua subterránea. La contaminación puede venir de vertidos, fugas o actividades antiguas."
 },
 {
+"t": "img",
+"src": "reels-img/t8-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El contaminante se retiene por adsorción, se mueve sobre todo por lixiviación hacia el acuífero y puede volatilizarse. Cada técnica de limpieza…",
+"say": "Mira esta figura del tema. El contaminante se retiene por adsorción, se mueve sobre todo por lixiviación hacia el acuífero y puede volatilizarse. Cada técnica de limpieza encaja con un tipo de contaminante."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2152,15 +2295,20 @@ window.REELS = [
 "say": "Vamos con separación y procesamiento. Plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6 PS · 7 otros laminados. Cuanto más bajo el número, más fácil el reciclaje."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Separación y procesamiento",
 "items": [
-"Plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6…",
+"Plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4…",
 "Cuanto más bajo el número, más fácil el reciclaje."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6 PS · 7 otros laminados. La segunda: cuanto más bajo el número, más fácil el reciclaje."
+"say": "La primera idea es esta: plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6 PS · 7 otros laminados. La segunda: cuanto más bajo el número, más fácil el reciclaje.",
+"_head": "En pocas ideas",
+"_items": [
+"Plásticos urbanos (código moldeado en el fondo): 1 PET · 2 PE-HD · 3 PVC · 4 PE-LD · 5 PP · 6…",
+"Cuanto más bajo el número, más fácil el reciclaje."
+]
 },
 {
 "t": "end",
@@ -2309,6 +2457,14 @@ window.REELS = [
 "say": "Vamos con tecnologías emergentes."
 },
 {
+"t": "img",
+"src": "reels-img/t10-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se prefiere siempre el escalón más alto posible: prevenir, reutilizar, reciclar, valorizar y, solo al final, eliminar.",
+"say": "Mira esta figura del tema. Se prefiere siempre el escalón más alto posible: prevenir, reutilizar, reciclar, valorizar y, solo al final, eliminar."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2412,16 +2568,22 @@ window.REELS = [
 "say": "Vamos con lo esencial en 30 segundos. Un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley 7/2022 y figura con asterisco (*) en la Lista Europea de Residuos (LER) : códigos de 6 cifras, 20 capítulos. Quedan excluidos los residuos radiactivos, los mineros, las emisiones a la atmósfera y las aguas residuales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lo esencialegundos",
 "items": [
-"Un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley 7/2022 y figura…",
-"Quedan excluidos los residuos radiactivos, los mineros, las emisiones a la atmósfera y las…",
-"Los RAEE (aparatos eléctricos y electrónicos) son a la vez valiosos (Cu, Al, Fe, Au, Ag, Pd…"
+"Un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley…",
+"Quedan excluidos los residuos radiactivos, los mineros, las emisiones a la…",
+"Los RAEE (aparatos eléctricos y electrónicos) son a la vez valiosos (Cu, Al…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley 7/2022 y figura con asterisco (*) en la Lista Europea de Residuos (LER) : códigos de 6 cifras, 20 capítulos. La segunda: quedan excluidos los residuos radiactivos, los mineros, las emisiones a la atmósfera y las aguas residuales. Y la tercera: los RAEE (aparatos eléctricos y electrónicos) son a la vez valiosos (Cu, Al, Fe, Au, Ag, Pd, tierras raras) y peligrosos (Hg, Pb, PBB, PCB, dioxinas)."
+"say": "La primera idea es esta: un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley 7/2022 y figura con asterisco (*) en la Lista Europea de Residuos (LER) : códigos de 6 cifras, 20 capítulos. La segunda: quedan excluidos los residuos radiactivos, los mineros, las emisiones a la atmósfera y las aguas residuales. Y la tercera: los RAEE (aparatos eléctricos y electrónicos) son a la vez valiosos (Cu, Al, Fe, Au, Ag, Pd, tierras raras) y peligrosos (Hg, Pb, PBB, PCB, dioxinas).",
+"_head": "En pocas ideas",
+"_items": [
+"Un residuo peligroso (RP) tiene alguna característica del Anexo I de la Ley 7/2022 y figura…",
+"Quedan excluidos los residuos radiactivos, los mineros, las emisiones a la atmósfera y las…",
+"Los RAEE (aparatos eléctricos y electrónicos) son a la vez valiosos (Cu, Al, Fe, Au, Ag, Pd…"
+]
 },
 {
 "t": "end",
@@ -2491,16 +2653,30 @@ window.REELS = [
 "say": "Vamos con etiquetado de residuos peligrosos. Código de 7 secciones separadas por //; los epígrafes de una sección, por guion. Etiqueta de al menos 10 × 10 cm."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El código tiene siete secciones separadas por doble barra. Los residuos electrónicos crecen de 62 a 82 millones de toneladas entre 2022 y 2030.",
+"say": "Mira esta figura del tema. El código tiene siete secciones separadas por doble barra. Los residuos electrónicos crecen de 62 a 82 millones de toneladas entre 2022 y 2030."
+},
+{
+"t": "mapa",
+"head": "Etiquetado de residuos…",
 "items": [
-"Código de 7 secciones separadas por // ; los epígrafes de una sección, por guion.",
+"Código de 7 secciones separadas por // ; los epígrafes de una sección, por…",
 "Etiqueta de al menos 10 × 10 cm .",
-"HP : 1 explosivo · 2 comburente · 3 inflamable · 4 irritante · 5 toxicidad específica en…"
+"HP : 1 explosivo · 2 comburente · 3 inflamable · 4 irritante · 5 toxicidad…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: código de 7 secciones separadas por //; los epígrafes de una sección, por guion. La segunda: etiqueta de al menos 10 × 10 cm. Y la tercera: HP : 1 explosivo · 2 comburente · 3 inflamable · 4 irritante · 5 toxicidad específica en órganos o por aspiración · 6 toxicidad aguda · 7 carcinógeno · 8 corrosivo · 9 infeccioso · 10 tóxico para la reproducción · 11 mutagénico · 12 libera un gas de toxicidad aguda · 13 sensibilizante · 14 ecotóxico."
+"say": "La primera idea es esta: código de 7 secciones separadas por //; los epígrafes de una sección, por guion. La segunda: etiqueta de al menos 10 × 10 cm. Y la tercera: HP : 1 explosivo · 2 comburente · 3 inflamable · 4 irritante · 5 toxicidad específica en órganos o por aspiración · 6 toxicidad aguda · 7 carcinógeno · 8 corrosivo · 9 infeccioso · 10 tóxico para la reproducción · 11 mutagénico · 12 libera un gas de toxicidad aguda · 13 sensibilizante · 14 ecotóxico.",
+"_head": "En pocas ideas",
+"_items": [
+"Código de 7 secciones separadas por // ; los epígrafes de una sección, por guion.",
+"Etiqueta de al menos 10 × 10 cm .",
+"HP : 1 explosivo · 2 comburente · 3 inflamable · 4 irritante · 5 toxicidad específica en…"
+]
 },
 {
 "t": "end",
@@ -2623,15 +2799,20 @@ window.REELS = [
 "say": "Vamos con residuos peligrosos. Un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable, corrosivo, tóxico, reactivo o ecotóxico. Su gestión exige registro, envasado y transporte autorizado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Residuos peligrosos",
 "items": [
-"Un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable, corrosivo, tóxico…",
+"Un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable…",
 "Su gestión exige registro, envasado y transporte autorizado."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable, corrosivo, tóxico, reactivo o ecotóxico. La segunda: su gestión exige registro, envasado y transporte autorizado."
+"say": "La primera idea es esta: un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable, corrosivo, tóxico, reactivo o ecotóxico. La segunda: su gestión exige registro, envasado y transporte autorizado.",
+"_head": "En pocas ideas",
+"_items": [
+"Un residuo peligroso tiene propiedades que lo hacen peligroso: inflamable, corrosivo, tóxico…",
+"Su gestión exige registro, envasado y transporte autorizado."
+]
 },
 {
 "t": "text",
@@ -2767,6 +2948,14 @@ window.REELS = [
 "say": "Vamos con programa de Vigilancia Ambiental (PVA)."
 },
 {
+"t": "img",
+"src": "reels-img/t12-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Seis fases: del documento inicial del promotor hasta la Declaración de Impacto Ambiental, que ya incluye el programa de vigilancia.",
+"say": "Mira esta figura del tema. Seis fases: del documento inicial del promotor hasta la Declaración de Impacto Ambiental, que ya incluye el programa de vigilancia."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -2871,15 +3060,20 @@ window.REELS = [
 "say": "Vamos con lo esencial en 30 segundos. La ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión medioambiental (SGMA) voluntarios y certificables. El análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la cuna a la tumba » y la huella de carbono mide los gases de efecto invernadero que genera una organización, producto o servicio."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lo esencialegundos",
 "items": [
-"La ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión medioambiental (SGMA)…",
-"El análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la cuna a la tumba »…"
+"La ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión…",
+"El análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión medioambiental (SGMA) voluntarios y certificables. La segunda: el análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la cuna a la tumba » y la huella de carbono mide los gases de efecto invernadero que genera una organización, producto o servicio."
+"say": "La primera idea es esta: la ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión medioambiental (SGMA) voluntarios y certificables. La segunda: el análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la cuna a la tumba » y la huella de carbono mide los gases de efecto invernadero que genera una organización, producto o servicio.",
+"_head": "En pocas ideas",
+"_items": [
+"La ISO 14001:2015 y el Reglamento EMAS III son sistemas de gestión medioambiental (SGMA)…",
+"El análisis del ciclo de vida (ACV) evalúa el impacto de un producto « de la cuna a la tumba »…"
+]
 },
 {
 "t": "end",
@@ -2908,15 +3102,20 @@ window.REELS = [
 "say": "Vamos con ISO 14001:2015 frente a EMAS III. EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010. Empezó en el sector industrial y hoy incluye servicios y gobiernos locales."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "ISO 14001:2015 frente a EMAS III",
 "items": [
-"EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010.",
+"EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero…",
 "Empezó en el sector industrial y hoy incluye servicios y gobiernos locales."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010. La segunda: empezó en el sector industrial y hoy incluye servicios y gobiernos locales."
+"say": "La primera idea es esta: EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010. La segunda: empezó en el sector industrial y hoy incluye servicios y gobiernos locales.",
+"_head": "En pocas ideas",
+"_items": [
+"EMAS III : Reglamento (CE) 1221/2009, de 22 de diciembre, en vigor desde enero de 2010.",
+"Empezó en el sector industrial y hoy incluye servicios y gobiernos locales."
+]
 },
 {
 "t": "end",
@@ -3087,6 +3286,14 @@ window.REELS = [
 "d": 6,
 "cap": "Un sistema de gestión ambiental (como ISO 14001) organiza la mejora continua del impacto de una empresa, con política…",
 "say": "Vamos con gestión ambiental. Un sistema de gestión ambiental (como ISO 14001) organiza la mejora continua del impacto de una empresa, con política, objetivos, control y revisión."
+},
+{
+"t": "img",
+"src": "reels-img/t13-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La ISO 14001 funciona con un ciclo de mejora continua (planificar, hacer, verificar, actuar). El ACV recorre todas las etapas del producto, de la…",
+"say": "Mira esta figura del tema. La ISO 14001 funciona con un ciclo de mejora continua (planificar, hacer, verificar, actuar). El ACV recorre todas las etapas del producto, de la cuna a la tumba."
 },
 {
 "t": "steps",
