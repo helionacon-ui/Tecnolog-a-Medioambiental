@@ -210,7 +210,7 @@
   /* ---------- pestañas de la libreta (solo se ven con «Cuaderno») ---------- */
   function pestanas() {
     var ac = acentoBase(), L = [], vistos = {}, nt = 0;
-    var src = document.querySelectorAll('nav.toc a[href], .an-pn a[href]');
+    var src = document.querySelectorAll('nav.toc a[href], nav.side a[href], #side a[href], .an-pn a[href]');
     function add(h, t, c) { if (vistos[h] || L.length > 13) return; vistos[h] = 1; L.push([h, t, c]); }
     add('index.html', 'Portada', ac);
     [].forEach.call(src, function (a) {
@@ -247,11 +247,11 @@
 
   /* ---------- acceso al apartado «Estilos de la guía» ---------- */
   function enlaceEstilos() {
-    var toc = document.querySelector('nav.toc');
+    var toc = document.querySelector('nav.toc, nav.side, #side');
     if (toc && !toc.querySelector('a[href="estilos.html"]')) {
       var a = document.createElement('a');
       a.href = 'estilos.html'; a.textContent = 'Estilos de la guía';
-      var primero = toc.querySelector('.grp ~ .grp');
+      var primero = toc.querySelector('.grp ~ .grp, h5 ~ h5');
       primero ? toc.insertBefore(a, primero) : toc.appendChild(a);
     }
     var g = document.querySelector('.an-ic .an-cards');

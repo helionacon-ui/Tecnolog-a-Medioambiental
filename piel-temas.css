@@ -24,22 +24,22 @@
   --cd-anillas:radial-gradient(circle at 14px 29px,var(--pt-hondo) 0 7px,var(--pt-anilla) 7.5px 10px,transparent 10.5px) 0 0/28px 58px repeat-y}
 /* la hoja: portada (cabecera + índice) y páginas de tema */
 :root[data-piel="cuaderno"] header.hero{background:none!important;border:0!important;margin-bottom:0!important}
-:root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap{
+:root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{
   position:relative;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;
   background-color:var(--cd-papel)!important;
   background-image:linear-gradient(var(--cd-cuad) 1px,transparent 1px),linear-gradient(90deg,var(--cd-cuad) 1px,transparent 1px)!important;
   background-size:26px 26px!important;box-shadow:0 14px 40px rgba(0,0,0,.55)}
 :root[data-piel="cuaderno"] .hero-in{border-radius:6px 6px 0 0;padding:52px 60px 36px 100px!important;margin-top:24px!important}
 :root[data-piel="cuaderno"] .an-ic{border-radius:0 0 6px 6px;padding:8px 60px 64px 100px!important;margin-top:0!important;margin-bottom:48px!important}
-:root[data-piel="cuaderno"] .wrap{border-radius:6px;padding:44px 52px 56px 100px!important;margin-top:18px!important}
-:root[data-piel="cuaderno"] .hero-in::before,:root[data-piel="cuaderno"] .an-ic::before,:root[data-piel="cuaderno"] .wrap::before{
+:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{border-radius:6px;padding:44px 52px 56px 100px!important;margin-top:18px!important}
+:root[data-piel="cuaderno"] .hero-in::before,:root[data-piel="cuaderno"] .an-ic::before,:root[data-piel="cuaderno"] .wrap::before,:root[data-piel="cuaderno"] .shell::before,:root[data-piel="cuaderno"] .layout::before{
   content:"";position:absolute;left:72px;top:0;bottom:0;width:2px;background:var(--cd-margen);pointer-events:none}
-:root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after{
+:root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after,:root[data-piel="cuaderno"] .shell::after,:root[data-piel="cuaderno"] .layout::after{
   content:"";position:absolute;left:-14px;top:0;bottom:0;width:28px;background:var(--cd-anillas);pointer-events:none}
 @media (max-width:760px){
-  :root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap{padding-left:40px!important;padding-right:18px!important}
-  :root[data-piel="cuaderno"] .hero-in::before,:root[data-piel="cuaderno"] .an-ic::before,:root[data-piel="cuaderno"] .wrap::before{left:26px}
-  :root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after{left:-10px}}
+  :root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{padding-left:40px!important;padding-right:18px!important}
+  :root[data-piel="cuaderno"] .hero-in::before,:root[data-piel="cuaderno"] .an-ic::before,:root[data-piel="cuaderno"] .wrap::before,:root[data-piel="cuaderno"] .shell::before,:root[data-piel="cuaderno"] .layout::before{left:26px}
+  :root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after,:root[data-piel="cuaderno"] .shell::after,:root[data-piel="cuaderno"] .layout::after{left:-10px}}
 /* pestañas a la derecha de la hoja */
 .cd-tabs{display:none}
 :root[data-piel="cuaderno"] .cd-tabs{display:flex;flex-direction:column;gap:6px;position:fixed;z-index:30;top:150px;left:calc(50% + 560px)}
@@ -242,13 +242,13 @@
 /* ===== Cuaderno con más aire: hoja más ancha, cuadrícula más suave, menos recuadros ===== */
 :root[data-piel="cuaderno"]{--cd-w:min(1320px,calc(100vw - 210px));--cd-cuad:rgba(220,235,232,.05);--cd-margen:rgba(240,135,107,.35)}
 @media (max-width:1360px){:root[data-piel="cuaderno"]{--cd-w:calc(100vw - 48px)}}
-:root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap{max-width:var(--cd-w)!important;width:var(--cd-w)}
+:root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{max-width:var(--cd-w)!important;width:var(--cd-w)}
 :root[data-piel="cuaderno"] .hero-in{padding:64px 72px 44px 104px!important;column-gap:56px!important}
 :root[data-piel="cuaderno"] .an-ic{padding:16px 72px 72px 104px!important}
-:root[data-piel="cuaderno"] .wrap{padding:52px 64px 64px 104px!important;column-gap:56px!important}
+:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{padding:52px 64px 64px 104px!important;column-gap:56px!important}
 :root[data-piel="cuaderno"] .cd-tabs{left:calc(50% + var(--cd-w)/2);top:160px}
 :root[data-piel="cuaderno"] .cd-tabs a{font-size:13px;padding:8px 12px 8px 10px}
-:root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after{opacity:.6}
+:root[data-piel="cuaderno"] .hero-in::after,:root[data-piel="cuaderno"] .an-ic::after,:root[data-piel="cuaderno"] .wrap::after,:root[data-piel="cuaderno"] .shell::after,:root[data-piel="cuaderno"] .layout::after{opacity:.6}
 /* menos líneas: cifras, pasos y «lo esencial» sin recuadro punteado */
 :root[data-piel="cuaderno"] .stats div,:root[data-piel="cuaderno"] .an-step{border:1px solid color-mix(in srgb,var(--line) 60%,transparent)!important;background:color-mix(in srgb,var(--pt-papel) 70%,transparent)!important}
 :root[data-piel="cuaderno"] .an-steps{gap:22px!important;margin-bottom:48px!important}
@@ -265,4 +265,7 @@
 :root[data-piel="cuaderno"] .box.trap{transform:rotate(.3deg)}
 :root[data-piel="cuaderno"] .toc a{padding:7px 12px!important;margin:3px 0}
 @media (max-width:760px){
-  :root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap{padding-left:40px!important;padding-right:18px!important}}
+  :root[data-piel="cuaderno"] .hero-in,:root[data-piel="cuaderno"] .an-ic,:root[data-piel="cuaderno"] .wrap,:root[data-piel="cuaderno"] .shell,:root[data-piel="cuaderno"] .layout{padding-left:40px!important;padding-right:18px!important}}
+
+/* Póster: el titular gigante solo en la portada; en el resto, grande pero contenido */
+:root[data-piel="poster"] h1:not(header.hero h1):not(.hero h1){font-size:clamp(38px,5vw,72px)!important;line-height:.95!important}
